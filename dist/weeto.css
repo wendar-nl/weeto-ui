@@ -348,13 +348,16 @@
     text-align: center;
     text-decoration: none;
     cursor: pointer;
+  }
+
+  /* The colours fade only on the way in, under the pointer. A transition on
+     the button itself could also run while the page loads, which shows as a
+     short flash of a grey button. */
+  .w-button:hover {
     transition:
       background-color var(--w-duration),
       border-color var(--w-duration),
       color var(--w-duration);
-  }
-
-  .w-button:hover {
     border-color: var(--w-color-accent);
     background: var(--w-color-hover);
     color: var(--w-color-text);
