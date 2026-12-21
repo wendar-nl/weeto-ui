@@ -20,7 +20,7 @@ jobs:
           npx --yes csstree-validator@4.0.1 dist/weeto.css
           npx --yes csstree-validator@4.0.1 examples/examples.css
       - name: Validate the page of examples
-        run: npx --yes html-validate@11.29.0 examples/index.html
+        run: npx --yes html-validate@11.29.0 examples/*.html
       - name: No scripts and nothing from elsewhere
         run: |
           ! grep -rniE "<script|@import url\(|https?://" dist examples --include=*.css --include=*.html

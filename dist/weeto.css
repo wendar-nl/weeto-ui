@@ -2,15 +2,15 @@
  * Weeto UI — the shared look of Weeto (wendar-meta, ADR 0023).
  *
  * Only CSS. Pages link this file from their own site; nothing is loaded
- * from elsewhere. Layers keep the order clear: a page's own rules come
- * after "utilities" and win without !important.
+ * from elsewhere. Everything sits in the layer "weeto": a page's own rules,
+ * outside that layer, win without !important.
  */
 
-@layer tokens, base, layout, components, utilities;
+@layer weeto.tokens, weeto.base, weeto.layout, weeto.components, weeto.utilities;
 
 /* ---------------------------------------------------------------- tokens */
 
-@layer tokens {
+@layer weeto.tokens {
   @font-face {
     font-family: "Figtree";
     font-style: normal;
@@ -35,7 +35,9 @@
     --w-color-accent-soft: #e3f1f2;
     --w-color-on-accent: #ffffff;
     --w-color-sand: #f3eadd;
+    /* Decoration only (the logo, drawings): too light for text, borders or icons. */
     --w-color-gold: #c2a27c;
+    --w-color-hover: color-mix(in oklab, var(--w-color-accent) 9%, var(--w-color-surface));
     --w-color-focus: #b35c00;
     --w-color-info: #0b6b74;
     --w-color-info-soft: #e3f1f2;
@@ -50,7 +52,7 @@
     --w-font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --w-font-heading: "Figtree", var(--w-font-body);
     --w-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --w-text-xs: 0.8125rem;
+    --w-text-xs: 0.875rem;
     --w-text-sm: 0.875rem;
     --w-text-md: 1rem;
     --w-text-lg: 1.125rem;
@@ -84,6 +86,13 @@
     --w-width-content: 55rem;
     --w-width-sidebar: 16.5rem;
 
+    /* Focus, disabled and stacking. */
+    --w-focus-width: 3px;
+    --w-focus-offset: 2px;
+    --w-disabled-opacity: 0.55;
+    --w-z-menu: 10;
+    --w-z-skip-link: 100;
+
     --w-duration: 120ms;
   }
 
@@ -110,20 +119,21 @@
       --w-color-warning-soft: #3a2e12;
       --w-color-danger: #ff8a80;
       --w-color-danger-soft: #3b1715;
+      --w-color-hover: color-mix(in oklab, var(--w-color-accent) 14%, var(--w-color-surface));
       --w-shadow-raised: 0 12px 32px rgb(0 0 0 / 0.45);
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
     :root {
-      --w-duration: 0ms;
+      --w-duration: 0.01ms;
     }
   }
 }
 
 /* ------------------------------------------------------------------ base */
 
-@layer base {
+@layer weeto.base {
   *,
   *::before,
   *::after {
@@ -182,8 +192,8 @@
   }
 
   :focus-visible {
-    outline: 3px solid var(--w-color-focus);
-    outline-offset: 2px;
+    outline: var(--w-focus-width) solid var(--w-color-focus);
+    outline-offset: var(--w-focus-offset);
   }
 
   hr {
@@ -211,7 +221,7 @@
 
 /* ---------------------------------------------------------------- layout */
 
-@layer layout {
+@layer weeto.layout {
   /* Things under each other, with one gap. */
   .w-stack {
     display: flex;
@@ -278,7 +288,7 @@
 
 /* ------------------------------------------------------------ components */
 
-@layer components {
+@layer weeto.components {
   /* Logo */
   .w-logo {
     display: block;
@@ -287,8 +297,14 @@
     inline-size: auto;
   }
 
+  /* The ring of the logo follows the accent, so it stays visible in dark mode. */
+  .w-logo-ring {
+    stroke: var(--w-color-accent);
+  }
+
   /* Card: a surface with a border. */
   .w-card {
+    container-type: inline-size;
     padding: var(--w-space-6);
     background: var(--w-color-surface);
     border: 1px solid var(--w-color-border);
@@ -322,7 +338,7 @@
     gap: var(--w-space-2);
     min-block-size: var(--w-control-height);
     padding: var(--w-space-2) var(--w-space-5);
-    border: 1px solid var(--w-color-border);
+    border: 1px solid var(--w-color-field-border);
     border-radius: var(--w-radius);
     background: var(--w-color-surface);
     color: var(--w-color-text);
@@ -334,11 +350,13 @@
     cursor: pointer;
     transition:
       background-color var(--w-duration),
-      border-color var(--w-duration);
+      border-color var(--w-duration),
+      color var(--w-duration);
   }
 
   .w-button:hover {
-    border-color: var(--w-color-field-border);
+    border-color: var(--w-color-accent);
+    background: var(--w-color-hover);
     color: var(--w-color-text);
   }
 
@@ -387,8 +405,31 @@
 
   .w-button:disabled,
   .w-button[aria-disabled="true"] {
-    opacity: 0.55;
+    opacity: var(--w-disabled-opacity);
     cursor: not-allowed;
+  }
+
+  /* Busy: the button shows it is working. A static ring under "less motion". */
+  .w-button[aria-busy="true"]::before {
+    content: "";
+    inline-size: 1em;
+    block-size: 1em;
+    border: 2px solid currentColor;
+    border-inline-end-color: transparent;
+    border-radius: var(--w-radius-full);
+    animation: w-spin 0.8s linear infinite;
+  }
+
+  @keyframes w-spin {
+    to {
+      transform: rotate(1turn);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .w-button[aria-busy="true"]::before {
+      animation: none;
+    }
   }
 
   /* Fields. The label is always visible; a hint and an error sit under it. */
@@ -418,8 +459,68 @@
     font: inherit;
   }
 
+  .w-input:hover {
+    border-color: var(--w-color-text);
+  }
+
   .w-input:focus-visible {
     border-color: var(--w-color-accent);
+  }
+
+  .w-input::placeholder {
+    color: var(--w-color-muted);
+    opacity: 1;
+  }
+
+  .w-input:disabled,
+  .w-input[readonly] {
+    background: var(--w-color-surface-sunken);
+    border-style: dashed;
+  }
+
+  .w-input:disabled {
+    opacity: var(--w-disabled-opacity);
+    cursor: not-allowed;
+  }
+
+  textarea.w-input {
+    min-block-size: 6rem;
+    resize: vertical;
+  }
+
+  select.w-input {
+    padding-inline-end: var(--w-space-8);
+  }
+
+  /* Checkboxes and radio buttons: native, in our colour, large enough to hit. */
+  .w-check {
+    display: flex;
+    gap: var(--w-space-3);
+    align-items: flex-start;
+    min-block-size: var(--w-control-height);
+    padding-block: var(--w-space-2);
+  }
+
+  .w-check input {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    margin: 0.125rem 0 0;
+    accent-color: var(--w-color-accent);
+  }
+
+  .w-fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: var(--w-space-1);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .w-fieldset > legend {
+    margin-block-end: var(--w-space-1);
+    padding: 0;
+    font-weight: 600;
   }
 
   .w-input[aria-invalid="true"] {
@@ -437,6 +538,7 @@
 
   /* One-time codes: larger, spaced digits. */
   .w-input-code {
+    padding-inline-end: 0;
     font-family: var(--w-font-mono);
     font-size: var(--w-text-xl);
     letter-spacing: 0.3em;
@@ -503,6 +605,25 @@
     --w-alert-soft: var(--w-color-danger-soft);
   }
 
+  /* An error summary at the top of a form: what is wrong, with links to the fields. */
+  .w-alert ul {
+    margin: var(--w-space-1) 0 0;
+    padding-inline-start: var(--w-space-5);
+  }
+
+  /* Nothing here yet: says so, and what to do. */
+  .w-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--w-space-3);
+    padding: var(--w-space-10) var(--w-space-6);
+    border: 1px dashed var(--w-color-field-border);
+    border-radius: var(--w-radius-lg);
+    color: var(--w-color-muted);
+    text-align: center;
+  }
+
   /* Steps: where you are in a process of a few steps. */
   .w-steps-count {
     margin-block-end: var(--w-space-2);
@@ -551,17 +672,24 @@
     font-weight: 700;
   }
 
-  .w-steps [aria-current="step"] .w-step-mark,
-  .w-steps .w-step-done .w-step-mark {
+  .w-steps [aria-current="step"] .w-step-mark {
     border-color: var(--w-color-accent);
     background: var(--w-color-accent);
     color: var(--w-color-on-accent);
+  }
+
+  /* Done: a check on a soft fill, so it differs from the step you are on. */
+  .w-steps .w-step-done .w-step-mark {
+    border-color: var(--w-color-accent);
+    background: var(--w-color-accent-soft);
+    color: var(--w-color-accent);
   }
 
   /* Tag: a short status next to a name. */
   .w-tag {
     display: inline-block;
     padding: 0.125rem var(--w-space-2);
+    border: 1px solid transparent;
     border-radius: var(--w-radius-sm);
     background: var(--w-color-surface-sunken);
     color: var(--w-color-muted);
@@ -616,9 +744,67 @@
     flex-direction: column;
     gap: var(--w-space-3);
     block-size: 100dvh;
+    overflow-y: auto;
     padding: var(--w-space-6) var(--w-space-4) var(--w-space-4);
     background: var(--w-color-surface);
     border-inline-end: 1px solid var(--w-color-border);
+  }
+
+  /* The account menu sits at the bottom of the side menu, as wide as it. */
+  .w-sidebar > .w-menu {
+    margin-block-start: auto;
+  }
+
+  .w-sidebar > .w-menu > summary {
+    inline-size: 100%;
+    justify-content: flex-start;
+  }
+
+  .w-sidebar > .w-menu > summary > span:not(.w-avatar) {
+    flex: 1;
+    text-align: start;
+  }
+
+  /* On a phone the menu becomes a bar on top: logo, the modules in a row
+     that scrolls sideways, and the account menu, which opens downwards. */
+  @media (max-width: 47.5rem) {
+    .w-sidebar {
+      position: static;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      block-size: auto;
+      overflow: visible;
+      padding: var(--w-space-3) var(--w-space-4);
+      border-inline-end: 0;
+      border-block-end: 1px solid var(--w-color-border);
+    }
+
+    .w-sidebar .w-nav {
+      flex-direction: row;
+      order: 3;
+      inline-size: 100%;
+      overflow-x: auto;
+    }
+
+    .w-sidebar .w-nav-heading {
+      display: none;
+    }
+
+    .w-sidebar > .w-menu {
+      margin-block-start: 0;
+      margin-inline-start: auto;
+    }
+
+    .w-sidebar > .w-menu > summary {
+      inline-size: auto;
+    }
+
+    .w-sidebar .w-menu-panel {
+      inset-inline: auto 0;
+      inset-block: calc(100% + var(--w-space-2)) auto;
+      min-inline-size: 15rem;
+    }
   }
 
   .w-nav {
@@ -636,8 +822,7 @@
     color: var(--w-color-muted);
     font-size: var(--w-text-xs);
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    letter-spacing: 0.02em;
   }
 
   .w-nav-link {
@@ -653,12 +838,14 @@
   }
 
   .w-nav-link:hover {
-    background: var(--w-color-surface-sunken);
+    background: var(--w-color-hover);
     color: var(--w-color-text);
   }
 
+  /* The page you are on: a bar and bold text, not colour alone. */
   .w-nav-link[aria-current="page"] {
     background: var(--w-color-accent-soft);
+    box-shadow: inset 3px 0 0 var(--w-color-accent);
     font-weight: 700;
   }
 
@@ -680,7 +867,7 @@
     position: absolute;
     inset-inline: 0;
     inset-block-end: calc(100% + var(--w-space-2));
-    z-index: 10;
+    z-index: var(--w-z-menu);
     display: flex;
     flex-direction: column;
     padding: var(--w-space-2);
@@ -702,7 +889,7 @@
   }
 
   .w-menu-item:hover {
-    background: var(--w-color-surface-sunken);
+    background: var(--w-color-hover);
     color: var(--w-color-text);
   }
 
@@ -735,7 +922,7 @@
     overflow-wrap: anywhere;
   }
 
-  @media (max-width: 34rem) {
+  @container (max-width: 30rem) {
     .w-facts > div {
       grid-template-columns: minmax(0, 1fr) auto;
       gap: var(--w-space-1) var(--w-space-3);
@@ -780,6 +967,12 @@
 
   .w-table .w-num {
     text-align: end;
+    white-space: nowrap;
+  }
+
+  /* A negative amount: a minus sign in the text, plus colour. */
+  .w-negative {
+    color: var(--w-color-danger);
   }
 
   /* More explanation for whoever wants it: closed by default. */
@@ -792,6 +985,7 @@
     display: inline-flex;
     align-items: center;
     gap: var(--w-space-1);
+    min-block-size: var(--w-control-height);
     color: var(--w-color-accent);
     cursor: pointer;
   }
@@ -803,7 +997,7 @@
 
 /* ------------------------------------------------------------- utilities */
 
-@layer utilities {
+@layer weeto.utilities {
   .w-visually-hidden {
     position: absolute;
     inline-size: 1px;
@@ -811,6 +1005,7 @@
     margin: -1px;
     overflow: hidden;
     clip: rect(0 0 0 0);
+    clip-path: inset(50%);
     white-space: nowrap;
     border: 0;
   }
@@ -822,10 +1017,49 @@
     padding: var(--w-space-2) var(--w-space-4);
     background: var(--w-color-surface);
     border-radius: var(--w-radius);
-    z-index: 100;
+    z-index: var(--w-z-skip-link);
   }
 
   .w-skip-link:focus {
     inset-block-start: var(--w-space-4);
+  }
+}
+
+/* -------------------------------------------- forced colours and printing */
+
+@layer weeto.utilities {
+  @media (forced-colors: active) {
+    .w-nav-link[aria-current="page"] {
+      outline: 2px solid CanvasText;
+    }
+
+    .w-steps [aria-current="step"] .w-step-mark {
+      background: Highlight;
+      color: HighlightText;
+    }
+
+    .w-tag,
+    .w-alert {
+      border-color: CanvasText;
+    }
+  }
+
+  @media print {
+    .w-sidebar,
+    .w-menu,
+    .w-skip-link {
+      display: none;
+    }
+
+    .w-shell {
+      display: block;
+    }
+
+    .w-card,
+    .w-alert,
+    .w-table-wrap {
+      box-shadow: none;
+      background: none;
+    }
   }
 }
