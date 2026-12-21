@@ -1,0 +1,86 @@
+/* Only for this page of examples; not part of Weeto UI. */
+.page {
+  --w-gap: var(--w-space-10);
+  max-inline-size: 60rem;
+  margin-inline: auto;
+  padding: var(--w-space-10) var(--w-space-5);
+}
+
+.page section {
+  --w-gap: var(--w-space-4);
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: var(--w-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--w-text-sm);
+}
+
+.swatch {
+  display: flex;
+  gap: var(--w-space-3);
+  align-items: center;
+}
+
+.swatch-chip {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  flex-shrink: 0;
+  border: 1px solid var(--w-color-border);
+  border-radius: var(--w-radius);
+  background: var(--swatch);
+}
+
+.swatch-page { --swatch: var(--w-color-page); }
+.swatch-surface { --swatch: var(--w-color-surface); }
+.swatch-text { --swatch: var(--w-color-text); }
+.swatch-muted { --swatch: var(--w-color-muted); }
+.swatch-border { --swatch: var(--w-color-border); }
+.swatch-accent { --swatch: var(--w-color-accent); }
+.swatch-accent-soft { --swatch: var(--w-color-accent-soft); }
+.swatch-sand { --swatch: var(--w-color-sand); }
+.swatch-gold { --swatch: var(--w-color-gold); }
+.swatch-success { --swatch: var(--w-color-success); }
+.swatch-warning { --swatch: var(--w-color-warning); }
+.swatch-danger { --swatch: var(--w-color-danger); }
+
+.examples-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
+  gap: var(--w-space-6);
+  align-items: start;
+}
+
+.form-sample {
+  max-inline-size: var(--w-width-form);
+}
+
+.sidebar-sample {
+  block-size: 26rem;
+  max-inline-size: var(--w-width-sidebar);
+  overflow: hidden;
+  border: 1px solid var(--w-color-border);
+  border-radius: var(--w-radius-lg);
+}
+
+.sidebar-sample .w-sidebar {
+  position: static;
+  block-size: 100%;
+}
+
+.sidebar-menu {
+  margin-block-start: auto;
+}
+
+.account-button {
+  justify-content: flex-start;
+}
+
+.account-button > span:not(.w-avatar) {
+  flex: 1;
+  text-align: start;
+}

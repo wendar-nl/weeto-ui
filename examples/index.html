@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weeto UI · onderdelen</title>
+<link rel="stylesheet" href="../dist/weeto.css">
+<link rel="stylesheet" href="examples.css">
+</head>
+<body>
+<a class="w-skip-link" href="#inhoud">Naar de inhoud</a>
+<main id="inhoud" class="page w-stack">
+<header class="w-stack">
+<svg class="w-logo" role="img" aria-label="Weeto" viewBox="-20 -20 2866 708"><path fill="currentColor" d="M180 656 10 156H144L248 478L353 156H483L586 473L691 156H825L655 656H525L418 318L310 656Z M1098 668Q1024 668 967.0 634.5Q910 601 877.5 542.0Q845 483 845 406Q845 329 878.5 270.0Q912 211 970.5 177.5Q1029 144 1105 144Q1171 144 1226.5 178.5Q1282 213 1315.5 279.5Q1349 346 1349 441H983Q988 491 1026.0 520.5Q1064 550 1112 550Q1153 550 1179.0 532.5Q1205 515 1219 487L1337 533Q1305 597 1246.0 632.5Q1187 668 1098 668ZM990 343H1206Q1203 312 1186.0 293.0Q1169 274 1146.0 265.0Q1123 256 1101 256Q1080 256 1055.5 264.5Q1031 273 1012.5 292.0Q994 311 990 343Z M1632 668Q1558 668 1501.0 634.5Q1444 601 1411.5 542.0Q1379 483 1379 406Q1379 329 1412.5 270.0Q1446 211 1504.5 177.5Q1563 144 1639 144Q1705 144 1760.5 178.5Q1816 213 1849.5 279.5Q1883 346 1883 441H1517Q1522 491 1560.0 520.5Q1598 550 1646 550Q1687 550 1713.0 532.5Q1739 515 1753 487L1871 533Q1839 597 1780.0 632.5Q1721 668 1632 668ZM1524 343H1740Q1737 312 1720.0 293.0Q1703 274 1680.0 265.0Q1657 256 1635 256Q1614 256 1589.5 264.5Q1565 273 1546.5 292.0Q1528 311 1524 343Z M2146 668Q2063 668 2020.5 627.0Q1978 586 1978 510V268H1897V156H1978V0H2110V156H2235V268H2110V481Q2110 546 2165 546Q2186 546 2212 528L2258 627Q2233 645 2204.0 656.5Q2175 668 2146 668Z"/><circle class="w-logo-ring" cx="2555.5" cy="406" r="220.5" fill="none" stroke-width="80"/><rect x="2503.5" y="354" width="104" height="104" fill="#C2A27C"/></svg>
+<h1>Weeto UI</h1>
+<p class="w-lead">Alle onderdelen van de opmaak van Weeto op één pagina. Gebruik wat hier staat; wat ontbreekt, komt eerst hier.</p>
+</header>
+
+<section class="w-stack" aria-labelledby="kleuren">
+<h2 id="kleuren">Kleuren</h2>
+<ul class="swatches"><li class="swatch swatch-page"><span class="swatch-chip"></span><span>Achtergrond<br><code>--w-color-page</code></span></li><li class="swatch swatch-surface"><span class="swatch-chip"></span><span>Vlak<br><code>--w-color-surface</code></span></li><li class="swatch swatch-text"><span class="swatch-chip"></span><span>Tekst<br><code>--w-color-text</code></span></li><li class="swatch swatch-muted"><span class="swatch-chip"></span><span>Gedempt<br><code>--w-color-muted</code></span></li><li class="swatch swatch-border"><span class="swatch-chip"></span><span>Rand<br><code>--w-color-border</code></span></li><li class="swatch swatch-accent"><span class="swatch-chip"></span><span>Accent<br><code>--w-color-accent</code></span></li><li class="swatch swatch-accent-soft"><span class="swatch-chip"></span><span>Accent zacht<br><code>--w-color-accent-soft</code></span></li><li class="swatch swatch-sand"><span class="swatch-chip"></span><span>Zand<br><code>--w-color-sand</code></span></li><li class="swatch swatch-gold"><span class="swatch-chip"></span><span>Goud<br><code>--w-color-gold</code></span></li><li class="swatch swatch-success"><span class="swatch-chip"></span><span>Gelukt<br><code>--w-color-success</code></span></li><li class="swatch swatch-warning"><span class="swatch-chip"></span><span>Let op<br><code>--w-color-warning</code></span></li><li class="swatch swatch-danger"><span class="swatch-chip"></span><span>Fout<br><code>--w-color-danger</code></span></li></ul>
+</section>
+
+<section class="w-stack" aria-labelledby="letters">
+<h2 id="letters">Letters</h2>
+<div class="w-card w-stack">
+<h1>Kop 1 · Figtree</h1>
+<h2>Kop 2 · Figtree</h2>
+<h3>Kop 3 · Figtree</h3>
+<p class="w-lead">Inleiding: wat deze pagina doet, in één zin.</p>
+<p>Gewone tekst in de lettertypes van het toestel: snel, vertrouwd, en goed leesbaar. <a href="#letters">Een link</a> is onderstreept.</p>
+<p class="w-muted">Gedempte tekst voor bijzaken.</p>
+</div>
+</section>
+
+<section class="w-stack" aria-labelledby="knoppen">
+<h2 id="knoppen">Knoppen</h2>
+<div class="w-card w-cluster">
+<button class="w-button w-button-primary" type="button"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M18.9 7a8 8 0 0 1 1.1 5v1a6 6 0 0 0 .8 3" />
+  <path d="M8 11a4 4 0 0 1 8 0v1a10 10 0 0 0 2 6" />
+  <path d="M12 11v2a14 14 0 0 0 2.5 8" />
+  <path d="M8 15a18 18 0 0 0 1.8 6" />
+  <path d="M4.9 19a22 22 0 0 1 -.9 -7v-1a8 8 0 0 1 12 -6.95" /></svg>Hoofdknop</button>
+<button class="w-button" type="button">Tweede knop</button>
+<button class="w-button w-button-quiet" type="button">Rustige knop</button>
+<button class="w-button w-button-danger" type="button"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7l16 0" />
+  <path d="M10 11l0 6" />
+  <path d="M14 11l0 6" />
+  <path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12" />
+  <path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3" /></svg>Verwijder</button>
+<button class="w-button w-button-small" type="button">Klein</button>
+<button class="w-button" type="button" disabled>Uit</button>
+<button class="w-button w-button-primary" type="button" aria-busy="true">Bezig…</button>
+</div>
+</section>
+
+<section class="w-stack" aria-labelledby="formulieren">
+<h2 id="formulieren">Formulieren</h2>
+<div class="examples-row">
+<div class="w-card w-card-form w-stack form-sample">
+<h2>Aanmelden</h2>
+<button class="w-button w-button-primary w-button-block" type="button"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M18.9 7a8 8 0 0 1 1.1 5v1a6 6 0 0 0 .8 3" />
+  <path d="M8 11a4 4 0 0 1 8 0v1a10 10 0 0 0 2 6" />
+  <path d="M12 11v2a14 14 0 0 0 2.5 8" />
+  <path d="M8 15a18 18 0 0 0 1.8 6" />
+  <path d="M4.9 19a22 22 0 0 1 -.9 -7v-1a8 8 0 0 1 12 -6.95" /></svg>Aanmelden met een passkey</button>
+<div class="w-or" role="separator">of</div>
+<a class="w-button w-button-block" href="#formulieren"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+  <path d="M3 7l9 6l9 -6" /></svg>Met een code per e-mail</a>
+<hr>
+<a href="#formulieren">Nieuw? Maak een account aan</a>
+</div>
+
+<div class="w-stack form-sample">
+<div>
+<p class="w-steps-count">Stap 1 van 4</p>
+<ol class="w-steps" aria-label="Stappen om je account te maken">
+<li aria-current="step"><span class="w-step-mark">1</span>Gegevens</li>
+<li><span class="w-step-mark">2</span>Code</li>
+<li><span class="w-step-mark">3</span>Passkey</li>
+<li><span class="w-step-mark">4</span>Herstelcodes</li>
+</ol>
+</div>
+<form class="w-card w-card-form w-form" action="#formulieren">
+<h2>Account aanmaken</h2>
+<div class="w-form-row">
+<div class="w-field"><label class="w-label" for="voornaam">Voornaam</label><input class="w-input" type="text" id="voornaam" name="given-name" autocomplete="given-name" required></div>
+<div class="w-field"><label class="w-label" for="achternaam">Achternaam</label><input class="w-input" type="text" id="achternaam" name="family-name" autocomplete="family-name" required></div>
+</div>
+<div class="w-field">
+<label class="w-label" for="email">E-mailadres</label>
+<input class="w-input" id="email" name="email" type="email" autocomplete="email" spellcheck="false" required aria-invalid="true" aria-describedby="email-fout" value="sanne@">
+<p class="w-field-error" id="email-fout"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+  <path d="M12 16h.01" /></svg>Vul een volledig e-mailadres in.</p>
+</div>
+<div class="w-field">
+<label class="w-label" for="code">Code uit de e-mail</label>
+<input class="w-input w-input-code" type="text" id="code" name="code" inputmode="numeric" pattern="[0-9]*" maxlength="6" spellcheck="false" autocapitalize="off" autocomplete="one-time-code" aria-describedby="code-hint">
+<p class="w-hint" id="code-hint">Zes cijfers, een kwartier geldig.</p>
+</div>
+<button class="w-button w-button-primary" type="submit">Volgende</button>
+<details class="w-explain"><summary><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M12 9h.01" />
+  <path d="M11 12h1v4h1" /></svg>Waarom geen wachtwoord?</summary><p>Een wachtwoord kan uitlekken of geraden worden. Je meldt je aan met een passkey op je toestel.</p></details>
+</form>
+</div>
+</div>
+</section>
+
+<section class="w-stack" aria-labelledby="meer">
+<h2 id="meer">Meer formulieronderdelen</h2>
+<div class="examples-row">
+<div class="w-stack">
+<div>
+<p class="w-steps-count">Stap 3 van 4</p>
+<ol class="w-steps" aria-label="Stappen om je account te maken">
+<li class="w-step-done"><span class="w-step-mark"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10" /></svg></span>Gegevens<span class="w-visually-hidden"> (klaar)</span></li>
+<li class="w-step-done"><span class="w-step-mark"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10" /></svg></span>Code<span class="w-visually-hidden"> (klaar)</span></li>
+<li aria-current="step"><span class="w-step-mark">3</span>Passkey</li>
+<li><span class="w-step-mark">4</span>Herstelcodes</li>
+</ol>
+</div>
+<div class="w-alert w-alert-error" role="alert"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+  <path d="M12 16h.01" /></svg><div><p><strong>Controleer twee velden</strong></p><ul><li><a href="#email">Vul een volledig e-mailadres in</a></li><li><a href="#keuze">Kies hoe je de code wilt krijgen</a></li></ul></div></div>
+</div>
+<form class="w-card w-form" action="#meer">
+<fieldset class="w-fieldset" id="keuze">
+<legend>Hoe wil je de code krijgen?</legend>
+<label class="w-check"><input type="radio" name="via" value="mail" checked>Per e-mail</label>
+<label class="w-check"><input type="radio" name="via" value="later">Later</label>
+</fieldset>
+<label class="w-check"><input type="checkbox" name="bewaard">Ik heb mijn herstelcodes bewaard</label>
+<div class="w-field"><label class="w-label" for="land">Land</label><select class="w-input" id="land" name="land" autocomplete="country"><option>Nederland</option><option>België</option></select></div>
+<div class="w-field"><label class="w-label" for="notitie">Notitie</label><textarea class="w-input" id="notitie" name="notitie" placeholder="Wat wil je onthouden?"></textarea></div>
+<button class="w-button w-button-primary" type="submit">Opslaan</button>
+</form>
+</div>
+<div class="w-empty"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+  <path d="M4 20h14" /></svg><p><strong>Nog geen beleggingen</strong></p><p>Lees een overzicht van je broker in om te beginnen.</p><a class="w-button w-button-primary" href="#meer">Overzicht inlezen</a></div>
+</section>
+
+<section class="w-stack" aria-labelledby="meldingen">
+<h2 id="meldingen">Meldingen</h2>
+<div class="w-stack">
+<div class="w-alert" role="status"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M12 9h.01" />
+  <path d="M11 12h1v4h1" /></svg><p>Klopt het adres, dan heb je binnen een minuut een code.</p></div>
+<div class="w-alert w-alert-success" role="status"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  <path d="M9 12l2 2l4 -4" /></svg><p>Je wijziging is opgeslagen.</p></div>
+<div class="w-alert w-alert-warning" role="status"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+  <path d="M12 16h.01" /></svg><p>Dit is je enige passkey. Maak eerst herstelcodes.</p></div>
+<div class="w-alert w-alert-error" role="alert"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v4" />
+  <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+  <path d="M12 16h.01" /></svg><p>Deze code klopt niet of is al gebruikt.</p></div>
+</div>
+</section>
+
+<section class="w-stack" aria-labelledby="kleintjes">
+<h2 id="kleintjes">Labels, avatar en tegel</h2>
+<div class="w-card w-cluster">
+<span class="w-tag">Binnenkort</span>
+<span class="w-tag w-tag-accent">Klaar</span>
+<span class="w-tag w-tag-sand">Nu in de maak</span>
+<span class="w-avatar" aria-hidden="true">SV</span>
+<span class="w-tile"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+  <path d="M4 20h14" /></svg></span>
+</div>
+</section>
+
+<section class="w-stack" aria-labelledby="menu">
+<h2 id="menu">Menu en accountmenu</h2>
+<div class="sidebar-sample">
+<nav class="w-sidebar" aria-label="Voorbeeldmenu">
+<ul class="w-nav">
+<li><a class="w-nav-link" href="#menu" aria-current="page"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></svg><span>Start</span></a></li>
+</ul>
+<p class="w-nav-heading">Modules</p>
+<ul class="w-nav">
+<li><a class="w-nav-link" href="#menu"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+  <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+  <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+  <path d="M4 20h14" /></svg><span>Beleggen</span><span class="w-tag">Binnenkort</span></a></li>
+</ul>
+<details class="w-menu sidebar-menu" open>
+<summary class="w-button w-button-block account-button"><span class="w-avatar" aria-hidden="true">SV</span><span><span class="w-visually-hidden">Accountmenu van </span>Sanne</span><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 9l4 -4l4 4" />
+  <path d="M16 15l-4 4l-4 -4" /></svg></summary>
+<div class="w-menu-panel">
+<a class="w-menu-item" href="#menu"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></svg>Account</a>
+<a class="w-menu-item" href="#menu"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 8v-2a2 2 0 0 0 -2 -2h-7a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2 -2v-2" />
+  <path d="M9 12h12l-3 -3" />
+  <path d="M18 15l3 -3" /></svg>Afmelden</a>
+</div>
+</details>
+</nav>
+</div>
+</section>
+
+<section class="w-stack" aria-labelledby="feiten">
+<h2 id="feiten">Gegevens en tabel</h2>
+<div class="w-card">
+<dl class="w-facts">
+<div><dt>Naam</dt><dd>Sanne de Vries</dd><button class="w-button w-button-small" type="button">Wijzig</button></div>
+<div><dt>E-mailadres</dt><dd>sanne@voorbeeld.test</dd><button class="w-button w-button-small" type="button">Wijzig</button></div>
+</dl>
+</div>
+<section class="w-table-wrap" tabindex="0" aria-label="Voorbeeld van een tabel">
+<table class="w-table">
+<caption class="w-visually-hidden">Voorbeeld van een tabel</caption>
+<thead><tr><th scope="col">Fonds</th><th scope="col" class="w-num">Aantal</th><th scope="col" class="w-num">Waarde</th></tr></thead>
+<tbody>
+<tr><td>[FONDS A]</td><td class="w-num">[AANTAL]</td><td class="w-num">[BEDRAG]</td></tr>
+<tr><td>[FONDS B]</td><td class="w-num">[AANTAL]</td><td class="w-num w-negative">−[BEDRAG]</td></tr>
+</tbody>
+</table>
+</section>
+</section>
+</main>
+</body>
+</html>

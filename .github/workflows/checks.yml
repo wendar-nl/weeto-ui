@@ -1,0 +1,26 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ui:
+    name: Formatting and validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate the CSS
+        run: |
+          npx --yes csstree-validator@4.0.1 dist/weeto.css
+          npx --yes csstree-validator@4.0.1 examples/examples.css
+      - name: Validate the page of examples
+        run: npx --yes html-validate@11.29.0 examples/*.html
+      - name: No scripts and nothing from elsewhere
+        run: |
+          ! grep -rniE "<script|@import url\(|https?://" dist examples --include=*.css --include=*.html
