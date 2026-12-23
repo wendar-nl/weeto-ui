@@ -123,3 +123,29 @@
   background: #0b6b74;
   color: #ffffff;
 }
+
+/* Illustrations, as cards. */
+.illustrations {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--w-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.illustration {
+  display: flex;
+  flex-direction: column;
+  gap: var(--w-space-2);
+}
+
+.illustration img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--w-radius);
+}
+
+.illustration code {
+  font-size: 0.8125rem;
+}
