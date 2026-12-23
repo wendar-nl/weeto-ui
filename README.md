@@ -11,6 +11,8 @@ pictogrammen; geen scripts.
 | `dist/weeto.css` | Tokens en onderdelen, in lagen: `tokens`, `base`, `layout`, `components`, `utilities` |
 | `dist/fonts/` | Figtree Bold (SIL Open Font License 1.1) voor koppen |
 | `dist/icons/` | Pictogrammen van Tabler Icons (MIT) die Weeto gebruikt |
+| `dist/logo/` | Het logo en het beeldmerk als bestand, voor gebruik buiten de pagina's; regels in `docs/logo.md` |
+| `docs/beeldstijl.md` | Stijlboek voor afbeeldingen, met referentiebeelden in `docs/beelden/` |
 | `examples/index.html` | Alle onderdelen op één pagina, met de HTML zoals je hem gebruikt |
 | `examples/shell.html` | De indeling van de app: menu links, op een telefoon een balk bovenaan |
 

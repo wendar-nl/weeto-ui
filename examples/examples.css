@@ -84,3 +84,42 @@
   flex: 1;
   text-align: start;
 }
+
+/* Logo variants, each on the background it is made for. */
+.logo-variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: var(--w-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.logo-variant {
+  display: flex;
+  flex-direction: column;
+  gap: var(--w-space-3);
+  align-items: flex-start;
+  padding: var(--w-space-6);
+  border: 1px solid var(--w-color-border);
+  border-radius: var(--w-radius);
+}
+
+.logo-variant code {
+  font-size: 0.8125rem;
+}
+
+.logo-on-light {
+  background: #f4f8f8;
+  color: #0f2a33;
+}
+
+.logo-on-dark {
+  background: #0e1f25;
+  color: #e6f0f1;
+}
+
+.logo-on-petrol {
+  background: #0b6b74;
+  color: #ffffff;
+}
