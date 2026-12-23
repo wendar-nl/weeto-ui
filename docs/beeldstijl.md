@@ -1,0 +1,108 @@
+# Beeldstijl van Weeto
+
+Dit stijlboek beschrijft hoe afbeeldingen in Weeto eruitzien en hoe je er
+een maakt: voor het helpcentrum, de site, lege schermen en uitleg in de
+app. Iedereen die een afbeelding maakt, mens of agent, volgt dit
+bestand. Zo past een afbeelding van over een jaar bij die van nu.
+
+Stand: **concept**. De steunkleur en de referentiebeelden worden gekozen
+na de eerste proef.
+
+## Waarvoor wel en niet
+
+- **Wel:** uitleg ondersteunen (een helpartikel, een stap, een leeg
+  scherm), een onderwerp herkenbaar maken.
+- **Niet:** versiering zonder betekenis, tekst in een afbeelding,
+  echte schermafbeeldingen (die verouderen bij elke wijziging), foto's
+  van mensen.
+- De tekst ernaast moet ook zonder de afbeelding te volgen zijn.
+
+## Kleuren
+
+| Rol | Licht | Donker | Gebruik |
+|---|---|---|---|
+| Petrol | `#0B6B74` | `#4FB3BC` | Hoofdkleur: de belangrijkste vorm |
+| Zand | `#C2A27C` | `#C2A27C` | Klein accent |
+| Steunkleur | nog te kiezen: koraal `#D9694A` of oker `#B07818` | koraal `#E58A6E` of oker `#E0B65A` | Eén accent per afbeelding, spaarzaam |
+| Vlak | `#E3F0F1` | `#1D3A44` | Achtergrond van de afbeelding |
+| Inkt | `#0F2A33` | `#E6EEF0` | Fijne lijnen, alleen waar nodig |
+
+Niet meer kleuren dan deze. Geen verlopen, geen glans, geen schaduwen.
+
+## Stijl in woorden
+
+- Vlakke illustratie, als uit een goed verzorgd papieren boekje: rustig,
+  eerlijk, een beetje warm.
+- Eenvoudige vormen met **zichtbare, iets onregelmatige randen**, alsof
+  ze met de hand zijn geknipt of getekend. Niet perfect glad of
+  symmetrisch: dat oogt als AI.
+- Veel lege ruimte. Eén onderwerp per afbeelding, hooguit drie
+  voorwerpen.
+- Voorwerpen, geen mensen. Is een mens nodig, dan alleen een hand of een
+  silhouet zonder gezicht.
+- Geen tekst, cijfers, logo's of herkenbare merken (ook geen telefoon
+  van een bekend merk).
+
+## Formaten
+
+| Waar | Verhouding | Grootte |
+|---|---|---|
+| Bovenaan een helpartikel | 3:1 | 1800 × 600 px |
+| Onderwerpkaart | 5:2 | 1000 × 400 px |
+| Leeg scherm in de app | 1:1 | 800 × 800 px |
+
+Lever WebP of PNG. Maak voor de donkere stand een tweede versie met de
+donkere kleuren uit de tabel.
+
+## De vaste opdracht
+
+Gebruik deze opdracht (in het Engels, daar werkt het model het best mee)
+en vervang alleen wat tussen haken staat. Geef bij elke opdracht de
+goedgekeurde referentiebeelden mee (zie onder), zodra die er zijn.
+
+```text
+Flat editorial illustration for a calm, trustworthy Dutch household app.
+Subject: [ONDERWERP, één zin].
+Composition: [VERHOUDING], one clear subject, at most three objects,
+lots of empty space, centred, nothing touching the edges.
+Style: simple flat shapes with slightly irregular, hand-cut edges, like
+paper cut-outs; no outlines except a few thin ink lines where needed;
+no gradients, no gloss, no shadows, no 3D, no texture noise.
+Colours, only these: background #E3F0F1; main shape petrol #0B6B74;
+small accent sand #C2A27C; one accent [STEUNKLEUR HEX]; thin lines
+#0F2A33.
+No people's faces, no text, no letters, no numbers, no logos, no brands.
+Match the style of the reference images exactly.
+```
+
+Voor de donkere stand: dezelfde opdracht met achtergrond `#1D3A44`,
+petrol `#4FB3BC`, lijnen `#E6EEF0` en de donkere steunkleur.
+
+## Werkwijze
+
+1. Maak de afbeelding met de vaste opdracht en de referentiebeelden.
+2. Kies met twee mensen of met de eigenaar: past het bij de
+   referentiebeelden, en zegt het iets over de tekst ernaast?
+3. Controleer: geen tekst of merk in beeld, alleen de kleuren uit de
+   tabel, de belangrijkste vorm haalt 3:1 tegen de achtergrond.
+4. Schrijf een korte beschrijving voor schermlezers, of markeer de
+   afbeelding als versiering als de tekst ernaast alles al zegt.
+5. Leg de afbeelding vast in de lijst hieronder, met de opdracht.
+
+## Gereedschap
+
+- Nu: Nano Banana 2 (Gemini 3.1 Flash Image) van Google. In de opdracht
+  staan nooit gegevens van gebruikers of persoonsgegevens.
+- Het gereedschap mag veranderen; de opdracht en de referentiebeelden
+  blijven.
+
+## Referentiebeelden
+
+Nog geen. Na de eerste proef komen hier de goedgekeurde afbeeldingen, en
+die gaan bij elke nieuwe opdracht mee.
+
+## Gemaakte afbeeldingen
+
+| Bestand | Waar | Onderwerp | Datum |
+|---|---|---|---|
+| | | | |

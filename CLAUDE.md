@@ -25,8 +25,9 @@ over. Deze repo is **openbaar**.
 
 ## Extra regels voor deze repo
 
-9. **Alleen CSS, lettertypes en pictogrammen.** Geen scripts, en niets
-   dat tijdens een bezoek van elders wordt geladen.
+9. **Alleen CSS, lettertypes, pictogrammen en de beeldstijl.** Geen
+   scripts, en niets dat tijdens een bezoek van elders wordt geladen.
+   Afbeeldingen volgen `docs/beeldstijl.md`.
 10. **Alles heet `w-…`:** klassen beginnen met `w-`, variabelen met
     `--w-`. Zo botst niets met de eigen regels van een repo.
 11. **Elk onderdeel staat op de voorbeeldpagina** (`examples/index.html`),
