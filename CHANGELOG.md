@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 1.2.0
+
+- Het logo en het beeldmerk als losse bestanden in `dist/logo/`: licht,
+  donker, wit op petrol, en het beeldmerk voor een app of tabblad. Met
+  regels in `docs/logo.md` en een rij op de voorbeeldpagina. Bestaande
+  schermen veranderen niet.
+
 ## 1.1.0
 
 - Vier pictogrammen erbij, voor een menu dat in te klappen is en een
