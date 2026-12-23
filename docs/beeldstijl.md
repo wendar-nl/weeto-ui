@@ -31,11 +31,14 @@ Niet meer kleuren dan deze. Geen verlopen, geen glans, geen schaduwen.
 
 ## Stijl in woorden
 
-- Vlakke illustratie, als uit een goed verzorgd papieren boekje: rustig,
-  eerlijk, een beetje warm.
-- Eenvoudige vormen met **zichtbare, iets onregelmatige randen**, alsof
-  ze met de hand zijn geknipt of getekend. Niet perfect glad of
-  symmetrisch: dat oogt als AI.
+- Strakke, vlakke illustratie: rustig, precies en eerlijk, zoals de toon
+  van Weeto (een betrouwbare notaris).
+- Eenvoudige geometrische vormen met **rechte, schone randen** en
+  afgeronde hoeken, zoals de onderdelen in `weeto-ui`. Geen glans,
+  diepte of effecten: dat oogt als AI. Strak is niet hetzelfde als
+  glad; hou het sober.
+- Voorwerpen zijn **algemeen**: een telefoon zonder inkeping of knoppen
+  van een bekend merk.
 - Veel lege ruimte. Eén onderwerp per afbeelding, hooguit drie
   voorwerpen.
 - Voorwerpen, geen mensen. Is een mens nodig, dan alleen een hand of een
@@ -67,12 +70,15 @@ Flat editorial illustration for a calm, trustworthy Dutch household app.
 Subject: [ONDERWERP, één zin].
 Composition: [VERHOUDING], one clear subject, at most three objects,
 lots of empty space, centred, nothing touching the edges.
-Style: simple flat shapes with slightly irregular, hand-cut edges, like
-paper cut-outs; no outlines except a few thin ink lines where needed;
-no gradients, no gloss, no shadows, no 3D, no texture noise.
+Style: clean, minimal flat vector illustration; simple geometric shapes
+with straight, crisp edges and softly rounded corners; generic objects
+(a phone without a notch or brand features); no outlines except a few
+thin ink lines where needed; no gradients, no gloss, no shadows, no 3D,
+no texture, no paper effect.
 Colours, only these: background #E3F0F1; main shape petrol #0B6B74;
-small accent sand #C2A27C; one accent ochre #B07818; thin lines
-#0F2A33.
+small accent sand #C2A27C; one small accent ochre #B07818; thin lines
+#0F2A33. Petrol and the background cover most of the image; sand and
+ochre stay small.
 No people's faces, no text, no letters, no numbers, no logos, no brands.
 Match the style of the reference images exactly.
 ```
