@@ -50,31 +50,37 @@ komen. De ring is klein en heeft een betekenis; hij overheerst nooit.
 
 | Rol | Licht | Donker | Gebruik |
 |---|---|---|---|
-| Achtergrond | `#F2F7F7` | nog vast te stellen | Egaal, heel licht |
-| Petrol | `#0B6B74` | | Rand van apparaten, de ring |
-| Inkt | `#0F2A33` | | Dunne randen, de verbindingslijn |
-| Wit | `#FFFFFF` | | Schermen, kaarten, de ring van binnen |
-| Zand | `#C2A27C` | | Kleine voorwerpen, details, het vierkant |
+| Achtergrond | `#F2F7F7` | `#16303A` | Egaal |
+| Petrol | `#0B6B74` | `#5CC2C9` | Rand van apparaten, de ring |
+| Inkt | `#0F2A33` | `#0E1F25`; de lijn `#A9BDC1` | Dunne randen, de verbindingslijn |
+| Wit | `#FFFFFF` | `#E6EEF0` | Schermen, kaarten, de ring van binnen |
+| Zand | `#C2A27C` | `#C2A27C` | Kleine voorwerpen, details, het vierkant |
 | Oker | `#B07818` | `#E0B65A` | Eén klein accent |
 
-Gemeten in de referentiebeelden: de achtergrond ligt rond `#F2F8F8`; `#F2F7F7` is de waarde om te vragen.
+De SVG kiest licht of donker zelf, met `prefers-color-scheme`.
 
-De donkere versies volgen; tot die tijd staat een afbeelding in de
-donkere stand op een licht, afgerond vlak.
+## Het eindbestand is een SVG
 
-## Formaten en bestanden
+Een beeld-AI maakt de **schets**; het **eindbestand** is een SVG,
+nagetekend in `docs/beelden/tekenen.py`. Zo zijn alle afbeeldingen even
+groot, met dezelfde lijn en exact deze kleuren, en de donkere stand komt
+uit hetzelfde bestand. Een nieuwe afbeelding is een paar regels in dat
+bestand; `python3 docs/beelden/tekenen.py` schrijft alle bestanden in
+`dist/illustraties/` opnieuw.
 
-| Waar | Verhouding | Bestand |
+Elke afbeelding bestaat in drie uitsneden van dezelfde tekening:
+
+| Bestand | Verhouding | Waar |
 |---|---|---|
-| Bovenaan een helpartikel | 3:1 | 1800 × 600 px, `…-kop-licht.webp` |
-| Onderwerpkaart | 5:2 | 1000 × 400 px, `…-kaart-licht.webp` |
-| Leeg scherm in de app | 1:1 | 800 × 800 px, `…-leeg-licht.webp` |
+| `…-kop.svg` | 3:1 | Bovenaan een helpartikel |
+| `…-kaart.svg` | 5:2 | Onderwerpkaart |
+| `…-leeg.svg` | 1:1 | Leeg scherm in de app |
 
-- Maak de afbeelding in 3:1. De kaart (5:2) wordt eruit gesneden: de lege
-  ruimte links en rechts valt weg, het onderwerp blijft heel.
+## Schetsen van een beeld-AI
+
+- Vraag de schets in 3:1.
 - Lever het origineel als PNG of JPEG in een zip-bestand. Een afbeelding
   die in een chat wordt geplakt, wordt vaak verkleind.
-- Zet om naar WebP, kwaliteit 88.
 
 ### Namen en beschrijving
 
@@ -119,16 +125,31 @@ Nu: Nano Banana (Gemini) van Google. In de opdracht staan nooit gegevens
 van gebruikers. Het gereedschap mag veranderen; de opdracht en de
 referentiebeelden blijven.
 
-## Referentiebeelden en gemaakte afbeeldingen
+## Afbeeldingen
 
-Geef de referentiebeelden bij elke nieuwe opdracht mee.
+In `dist/illustraties/`, elk als `-kop`, `-kaart` en `-leeg`. De
+alt-tekst staat ook in het bestand (`aria-label`). Op een onderwerpkaart,
+waar de tekst ernaast alles zegt, krijgt de afbeelding `alt=""`.
 
-| Bestand (in `beelden/`) | Referentie | Alt-tekst | Datum |
-|---|---|---|---|
-| `passkey-aanmelden-met-vingerafdruk-kop-licht.webp` | ja | Een telefoon met een vingerafdruk, via Weeto verbonden met een sleutel: aanmelden met een passkey. | 2026-12-23 |
-| `passkey-aanmelden-met-vingerafdruk-kaart-licht.webp` | | (leeg op een onderwerpkaart) | 2026-12-23 |
-| `account-naam-en-e-mailadres-wijzigen-kop-licht.webp` | ja | Een profielkaart, via Weeto verbonden met een potlood: je naam en e-mailadres wijzigen. | 2026-12-23 |
-| `account-naam-en-e-mailadres-wijzigen-kaart-licht.webp` | | (leeg op een onderwerpkaart) | 2026-12-23 |
+| Naam | Alt-tekst |
+|---|---|
+| `passkey-aanmelden-met-vingerafdruk` | Een telefoon met een vingerafdruk, via Weeto verbonden met een sleutel: aanmelden met een passkey. |
+| `account-naam-en-e-mailadres-wijzigen` | Een profielkaart, via Weeto verbonden met een potlood: je naam en e-mailadres wijzigen. |
+| `leden-uitnodigen-en-rechten-geven` | Een kaart met twee personen, via Weeto verbonden met een lijst met een vinkje: leden en hun rechten. |
+| `gegevens-en-privacy` | Een document, via Weeto verbonden met een slot: je gegevens blijven van jou. |
+| `beleggen-inzicht-in-je-beleggingen` | Een kaart met een stijgende lijn, via Weeto verbonden met een munt: beleggen. |
+| `uitnodiging-voor-een-weeto` | Een envelop, via Weeto verbonden met een kaart met een nieuw lid: een uitnodiging. |
+| `leeg-overzicht` | Een leeg overzicht, via Weeto verbonden met een plantje: hier komt straks je overzicht. |
+| `nog-geen-rechten` | Een map, via Weeto verbonden met een slot: je hebt hier nog geen rechten. |
+| `helpcentrum-uitleg-en-antwoorden` | Een open boek, via Weeto verbonden met een lamp: uitleg en antwoorden. |
+
+## Referentiebeelden voor schetsen
+
+Geef deze mee bij een opdracht aan een beeld-AI: de schetsen van Gemini
+waaruit de stijl is gekozen, in `beelden/`.
+
+- `passkey-aanmelden-met-vingerafdruk-kop-licht.webp`
+- `account-naam-en-e-mailadres-wijzigen-kop-licht.webp`
 
 ### Hoe de referentiebeelden zijn gemaakt
 

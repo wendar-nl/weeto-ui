@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 1.3.0
+
+- Negen illustraties voor het helpcentrum en lege schermen in
+  `dist/illustraties/`, als SVG in drie uitsneden (kop, kaart, leeg). Ze
+  volgen zelf de lichte en donkere stand. Met een rij op de
+  voorbeeldpagina. Bestaande schermen veranderen niet.
+
 ## 1.2.0
 
 - Het logo en het beeldmerk als losse bestanden in `dist/logo/`: licht,
