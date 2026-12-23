@@ -5,8 +5,8 @@ een maakt: voor het helpcentrum, de site, lege schermen en uitleg in de
 app. Iedereen die een afbeelding maakt, mens of agent, volgt dit
 bestand. Zo past een afbeelding van over een jaar bij die van nu.
 
-Stand: **concept**. De steunkleur is oker (gekozen 2026-12-23). De
-referentiebeelden worden gekozen na de eerste proef.
+Stand: **concept**. De steunkleur is oker (gekozen 2026-12-23). Het
+eerste referentiebeeld is goedgekeurd op 2026-12-23.
 
 ## Waarvoor wel en niet
 
@@ -106,11 +106,29 @@ petrol `#4FB3BC`, oker `#E0B65A` en lijnen `#E6EEF0`.
 
 ## Referentiebeelden
 
-Nog geen. Na de eerste proef komen hier de goedgekeurde afbeeldingen, en
-die gaan bij elke nieuwe opdracht mee.
+Geef deze bij elke nieuwe opdracht mee. Een afbeelding wordt pas
+referentiebeeld als de eigenaar hem goedkeurt.
+
+| Bestand | Waarom een voorbeeld |
+|---|---|
+| `beelden/passkey-licht.webp` | De eerste goedgekeurde afbeelding (2026-12-23): strak, één groot vlak in petrol, het belangrijkste voorwerp licht zodat het opvalt, oker klein, geen schaduw. |
 
 ## Gemaakte afbeeldingen
 
 | Bestand | Waar | Onderwerp | Datum |
 |---|---|---|---|
-| | | | |
+| `beelden/passkey-licht.webp` | Helpartikel "Wat is een passkey?" | Telefoon met vingerafdruk en sleutel, lichte stand | 2026-12-23 |
+
+### Hoe `passkey-licht.webp` is gemaakt
+
+Eerst de vaste opdracht, met als onderwerp: *a smartphone lying on a
+table, its screen showing a large fingerprint, with a small key resting
+beside it*, verhouding 3:1. Daarna, in hetzelfde gesprek:
+
+```text
+Keep the composition and style exactly the same, but:
+- make the phone screen white #FFFFFF with the fingerprint in petrol #0B6B74, so the phone stands out clearly from the petrol block;
+- make the key ochre #B07818;
+- remove all shadows;
+- make the petrol block about 20% smaller.
+```
