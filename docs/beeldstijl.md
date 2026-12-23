@@ -5,8 +5,8 @@ een maakt: voor het helpcentrum, de site, lege schermen en uitleg in de
 app. Iedereen die een afbeelding maakt, mens of agent, volgt dit
 bestand. Zo past een afbeelding van over een jaar bij die van nu.
 
-Stand: **concept**. De steunkleur en de referentiebeelden worden gekozen
-na de eerste proef.
+Stand: **concept**. De steunkleur is oker (gekozen 2026-12-23). De
+referentiebeelden worden gekozen na de eerste proef.
 
 ## Waarvoor wel en niet
 
@@ -23,7 +23,7 @@ na de eerste proef.
 |---|---|---|---|
 | Petrol | `#0B6B74` | `#4FB3BC` | Hoofdkleur: de belangrijkste vorm |
 | Zand | `#C2A27C` | `#C2A27C` | Klein accent |
-| Steunkleur | nog te kiezen: koraal `#D9694A` of oker `#B07818` | koraal `#E58A6E` of oker `#E0B65A` | Eén accent per afbeelding, spaarzaam |
+| Oker (steunkleur) | `#B07818` | `#E0B65A` | Eén accent per afbeelding, spaarzaam |
 | Vlak | `#E3F0F1` | `#1D3A44` | Achtergrond van de afbeelding |
 | Inkt | `#0F2A33` | `#E6EEF0` | Fijne lijnen, alleen waar nodig |
 
@@ -56,8 +56,10 @@ donkere kleuren uit de tabel.
 
 ## De vaste opdracht
 
-Gebruik deze opdracht (in het Engels, daar werkt het model het best mee)
-en vervang alleen wat tussen haken staat. Geef bij elke opdracht de
+Gebruik deze opdracht en vervang alleen wat tussen haken staat. Hij is in
+het Engels omdat beeldmodellen Engelse opdrachten het nauwkeurigst
+volgen; de gebruiker ziet hem nooit. Plak hem in Gemini of Google AI
+Studio. Geef bij elke opdracht de
 goedgekeurde referentiebeelden mee (zie onder), zodra die er zijn.
 
 ```text
@@ -69,14 +71,14 @@ Style: simple flat shapes with slightly irregular, hand-cut edges, like
 paper cut-outs; no outlines except a few thin ink lines where needed;
 no gradients, no gloss, no shadows, no 3D, no texture noise.
 Colours, only these: background #E3F0F1; main shape petrol #0B6B74;
-small accent sand #C2A27C; one accent [STEUNKLEUR HEX]; thin lines
+small accent sand #C2A27C; one accent ochre #B07818; thin lines
 #0F2A33.
 No people's faces, no text, no letters, no numbers, no logos, no brands.
 Match the style of the reference images exactly.
 ```
 
 Voor de donkere stand: dezelfde opdracht met achtergrond `#1D3A44`,
-petrol `#4FB3BC`, lijnen `#E6EEF0` en de donkere steunkleur.
+petrol `#4FB3BC`, oker `#E0B65A` en lijnen `#E6EEF0`.
 
 ## Werkwijze
 
