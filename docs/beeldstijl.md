@@ -21,10 +21,10 @@ eerste referentiebeeld is goedgekeurd op 2026-12-23.
 
 | Rol | Licht | Donker | Gebruik |
 |---|---|---|---|
-| Petrol | `#0B6B74` | `#4FB3BC` | Hoofdkleur: de belangrijkste vorm |
+| Petrol | `#0B6B74` | `#0B6B74` (vlakken), `#4FB3BC` (alleen dunne lijnen) | Hoofdkleur: de belangrijkste vorm |
 | Zand | `#C2A27C` | `#C2A27C` | Klein accent |
 | Oker (steunkleur) | `#B07818` | `#E0B65A` | Eén accent per afbeelding, spaarzaam |
-| Vlak | `#E3F0F1` | `#1D3A44` | Achtergrond van de afbeelding |
+| Vlak | `#E3F0F1` | `#16303A` | Achtergrond van de afbeelding |
 | Inkt | `#0F2A33` | `#E6EEF0` | Fijne lijnen, alleen waar nodig |
 
 Niet meer kleuren dan deze. Geen verlopen, geen glans, geen schaduwen.
@@ -83,8 +83,10 @@ No people's faces, no text, no letters, no numbers, no logos, no brands.
 Match the style of the reference images exactly.
 ```
 
-Voor de donkere stand: dezelfde opdracht met achtergrond `#1D3A44`,
-petrol `#4FB3BC`, oker `#E0B65A` en lijnen `#E6EEF0`.
+Voor de donkere stand: vraag in hetzelfde gesprek om dezelfde
+afbeelding met achtergrond `#16303A`, het grote vlak diep petrol
+`#0B6B74`, lichte vlakken `#E6EEF0`, oker `#E0B65A` en lijnen
+`#0E1F25`. Een licht petrol vlak (`#4FB3BC`) bleek te fel.
 
 ## Werkwijze
 
@@ -112,12 +114,14 @@ referentiebeeld als de eigenaar hem goedkeurt.
 | Bestand | Waarom een voorbeeld |
 |---|---|
 | `beelden/passkey-licht.webp` | De eerste goedgekeurde afbeelding (2026-12-23): strak, één groot vlak in petrol, het belangrijkste voorwerp licht zodat het opvalt, oker klein, geen schaduw. |
+| `beelden/passkey-donker.webp` | Dezelfde in de donkere stand: het vlak blijft diep petrol (een licht petrol vlak wordt te fel), het scherm licht, oker lichter. |
 
 ## Gemaakte afbeeldingen
 
 | Bestand | Waar | Onderwerp | Datum |
 |---|---|---|---|
 | `beelden/passkey-licht.webp` | Helpartikel "Wat is een passkey?" | Telefoon met vingerafdruk en sleutel, lichte stand | 2026-12-23 |
+| `beelden/passkey-donker.webp` | Idem | Idem, donkere stand | 2026-12-23 |
 
 ### Hoe `passkey-licht.webp` is gemaakt
 
