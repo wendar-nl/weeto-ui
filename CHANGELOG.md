@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.4.0
+
+- Een icoon voor het beginscherm van een telefoon:
+  `dist/logo/beginscherm-icoon.png`, 180 × 180 pixels, gemaakt uit
+  `beeldmerk-app.svg`. Safari op een iPhone gebruikt geen SVG voor het
+  beginscherm. Met een regel in `docs/logo.md` en op de
+  voorbeeldpagina. Bestaande schermen veranderen niet.
+
 ## 1.3.1
 
 - Elke uitsnede van een illustratie staat nu in het midden van wat er
