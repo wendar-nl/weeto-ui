@@ -66,7 +66,9 @@ nagetekend in `docs/beelden/tekenen.py`. Zo zijn alle afbeeldingen even
 groot, met dezelfde lijn en exact deze kleuren, en de donkere stand komt
 uit hetzelfde bestand. Een nieuwe afbeelding is een paar regels in dat
 bestand; `python3 docs/beelden/tekenen.py` schrijft alle bestanden in
-`dist/illustraties/` opnieuw.
+`dist/illustraties/` opnieuw. Het script heeft `svgelements` nodig
+(`pip install svgelements`) om elke uitsnede in het midden te zetten van
+wat er getekend is.
 
 Elke afbeelding bestaat in drie uitsneden van dezelfde tekening:
 

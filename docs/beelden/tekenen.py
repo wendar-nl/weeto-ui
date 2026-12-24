@@ -264,7 +264,27 @@ PICTURES = {
         "Een open boek, via Weeto verbonden met een lamp: uitleg en antwoorden.",
     ),
 }
-CROPS = {"kop": "0 0 1800 600", "kaart": "150 0 1500 600", "leeg": "450 -150 900 900"}
+# Each crop is centred on what is drawn, not on the ring: objects differ in
+# width, and an empty screen showed a wide margin on one side only.
+# Width and height of each crop; the leeg crop leaves room around the drawing.
+CROPS = {"kop": (1800, 600), "kaart": (1500, 600), "leeg": (1100, 1100)}
+
+
+def centre(left, right):
+    """The middle of what is drawn (needs svgelements: pip install svgelements)."""
+    import io
+
+    from svgelements import SVG
+
+    drawing = f'<svg xmlns="http://www.w3.org/2000/svg"><g fill="none">{left}{link()}{right}</g></svg>'
+    x0, y0, x1, y1 = SVG.parse(io.StringIO(drawing)).bbox()
+    return (x0 + x1) / 2, (y0 + y1) / 2
+
+
+def view_box(crop, middle):
+    width, height = CROPS[crop]
+    x, y = middle
+    return f"{round(x - width / 2)} {round(y - height / 2)} {width} {height}"
 
 
 def svg(left, right, label, vb):
@@ -277,6 +297,9 @@ def svg(left, right, label, vb):
 
 if __name__ == "__main__":
     for name, (left, right, label) in PICTURES.items():
-        for crop, vb in CROPS.items():
-            (OUT / f"{name}-{crop}.svg").write_text(svg(left, right, label, vb))
+        middle = centre(left, right)
+        for crop in CROPS:
+            (OUT / f"{name}-{crop}.svg").write_text(
+                svg(left, right, label, view_box(crop, middle))
+            )
     print(len(list(OUT.iterdir())), "files")

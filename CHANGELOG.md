@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.3.1
+
+- Elke uitsnede van een illustratie staat nu in het midden van wat er
+  getekend is, niet meer in het midden van de ring. Vooral op een leeg
+  scherm (uitsnede leeg) was de marge links veel kleiner dan rechts. De
+  uitsnede leeg laat ook meer ruimte rond de tekening. Dezelfde
+  bestanden en namen; geen ander onderdeel verandert.
+
 ## 1.3.0
 
 - Negen illustraties voor het helpcentrum en lege schermen in
