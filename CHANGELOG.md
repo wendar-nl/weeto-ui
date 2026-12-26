@@ -1,5 +1,16 @@
 # Wijzigingen
 
+## 1.5.0
+
+- Een kleine tegel, `w-tile-small`, als herkenning van een module in een
+  menu of een lijst. In het menu keert de tegel om op de pagina waar je
+  bent. De regel wanneer je hem gebruikt, staat in het brandbook
+  (`wendar-meta`, `docs/merk/weeto.md`).
+- Het pictogram `chevron-right`, voor een regel die naar een volgende
+  pagina gaat (Tabler Icons, MIT).
+- Bestaande schermen veranderen niet: niemand gebruikte al een tegel in
+  een menu.
+
 ## 1.4.0
 
 - Een icoon voor het beginscherm van een telefoon:
