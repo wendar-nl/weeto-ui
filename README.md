@@ -12,7 +12,7 @@ pictogrammen; geen scripts.
 | `dist/fonts/` | Figtree Bold (SIL Open Font License 1.1) voor koppen |
 | `dist/icons/` | Pictogrammen van Tabler Icons (MIT) die Weeto gebruikt |
 | `dist/logo/` | Het logo en het beeldmerk als bestand, voor gebruik buiten de pagina's; regels in `docs/logo.md` |
-| `dist/illustraties/` | Illustraties voor het helpcentrum en lege schermen, als SVG in drie uitsneden |
+| `dist/illustraties/` | Illustraties voor het helpcentrum en lege schermen, als SVG in vier uitsneden |
 | `docs/beeldstijl.md` | Stijlboek voor afbeeldingen; `docs/beelden/tekenen.py` tekent de illustraties |
 | `examples/index.html` | Alle onderdelen op één pagina, met de HTML zoals je hem gebruikt |
 | `examples/shell.html` | De indeling van de app: menu links, op een telefoon een balk bovenaan |
@@ -44,7 +44,7 @@ Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
 vinkjes), `w-empty`, `w-tag`, `w-avatar`, `w-tile` (`-small` voor een
 module in een menu of lijst), `w-sidebar`, `w-nav`, `w-menu`, `w-facts`, `w-table` (met `w-num` en `w-negative`),
 `w-explain`, `w-guide` (met `-aside`, `-under`, `-questions` en
-`-illustration`), `w-howto`. Een knop met `aria-busy="true"` toont dat hij bezig is.
+`-illustration`), `w-howto`, `w-help` (Hulp, rechtsonder). Een knop met `aria-busy="true"` toont dat hij bezig is.
 
 Alles staat in de laag `weeto`; je eigen CSS daarbuiten wint altijd.
 
