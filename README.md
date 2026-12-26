@@ -12,7 +12,7 @@ pictogrammen; geen scripts.
 | `dist/fonts/` | Figtree Bold (SIL Open Font License 1.1) voor koppen |
 | `dist/icons/` | Pictogrammen van Tabler Icons (MIT) die Weeto gebruikt |
 | `dist/logo/` | Het logo en het beeldmerk als bestand, voor gebruik buiten de pagina's; regels in `docs/logo.md` |
-| `dist/illustraties/` | Illustraties voor het helpcentrum en lege schermen, als SVG in vier uitsneden |
+| `dist/illustraties/` | Illustraties voor het helpcentrum en lege schermen, als SVG in vijf uitsneden |
 | `docs/beeldstijl.md` | Stijlboek voor afbeeldingen; `docs/beelden/tekenen.py` tekent de illustraties |
 | `examples/index.html` | Alle onderdelen op één pagina, met de HTML zoals je hem gebruikt |
 | `examples/shell.html` | De indeling van de app: menu links, op een telefoon een balk bovenaan |
