@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 1.6.0
+
+- Stappen met uitleg: `w-guide` zet één stap links en "Wat gebeurt er?"
+  rechts. Op een telefoon klapt de uitleg in onder de stap. Met
+  `w-centered-wide` voor de breedte en `w-howto` voor de korte uitleg
+  hoe iets bij een ander bedrijf gaat (`wendar-meta`, ADR 0035).
+  Voorbeeld: `examples/guide.html`.
+- De maten zijn die van een nieuw account in `wendar-auth`, dat later op
+  dit onderdeel overgaat. Bestaande schermen veranderen niet.
+
 ## 1.5.0
 
 - Een kleine tegel, `w-tile-small`, als herkenning van een module in een

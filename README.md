@@ -16,6 +16,7 @@ pictogrammen; geen scripts.
 | `docs/beeldstijl.md` | Stijlboek voor afbeeldingen; `docs/beelden/tekenen.py` tekent de illustraties |
 | `examples/index.html` | Alle onderdelen op één pagina, met de HTML zoals je hem gebruikt |
 | `examples/shell.html` | De indeling van de app: menu links, op een telefoon een balk bovenaan |
+| `examples/guide.html` | Stappen met uitleg ernaast, voor alles waar iemand gegevens naar Weeto brengt |
 
 ## Gebruiken
 
@@ -32,7 +33,7 @@ Klassen beginnen met `w-`, variabelen met `--w-`.
 ### Onderdelen
 
 Opbouw: `w-stack`, `w-cluster`, `w-grid`, `w-centered` (een klein
-formulier in het midden), `w-shell` (menu links, inhoud rechts; op een
+formulier in het midden; `w-centered-wide` voor stappen met uitleg), `w-shell` (menu links, inhoud rechts; op een
 telefoon een balk bovenaan).
 
 Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
@@ -42,7 +43,8 @@ Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
 (met `w-step-done`), `w-check` en `w-fieldset` (keuzerondjes en
 vinkjes), `w-empty`, `w-tag`, `w-avatar`, `w-tile` (`-small` voor een
 module in een menu of lijst), `w-sidebar`, `w-nav`, `w-menu`, `w-facts`, `w-table` (met `w-num` en `w-negative`),
-`w-explain`. Een knop met `aria-busy="true"` toont dat hij bezig is.
+`w-explain`, `w-guide` (met `-aside`, `-under`, `-questions` en
+`-illustration`), `w-howto`. Een knop met `aria-busy="true"` toont dat hij bezig is.
 
 Alles staat in de laag `weeto`; je eigen CSS daarbuiten wint altijd.
 
