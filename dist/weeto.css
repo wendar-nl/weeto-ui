@@ -688,6 +688,118 @@
     color: var(--w-color-accent);
   }
 
+  /* Guide: one step on the left, "Wat gebeurt er?" on the right (wendar-meta,
+     ADR 0035). On a phone the explanation folds up under the step. Put
+     w-centered-wide on w-centered to give it room. */
+  .w-guide {
+    display: flex;
+    flex-direction: column;
+    gap: var(--w-space-8);
+  }
+
+  .w-guide-aside {
+    display: none;
+  }
+
+  .w-guide-aside h2,
+  .w-guide-under > summary {
+    display: flex;
+    align-items: center;
+    gap: var(--w-space-2);
+  }
+
+  .w-guide-aside h2 {
+    font-size: var(--w-text-lg);
+  }
+
+  .w-guide-aside p,
+  .w-guide-under p {
+    margin: 0;
+    color: var(--w-color-muted);
+  }
+
+  .w-guide-under {
+    padding-block-start: var(--w-space-4);
+    border-block-start: 1px solid var(--w-color-border);
+  }
+
+  .w-guide-under > summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .w-guide-under > div {
+    padding-block-start: var(--w-space-3);
+  }
+
+  .w-guide-questions {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .w-guide-questions .w-explain > summary {
+    min-block-size: auto;
+    padding-block: var(--w-space-2);
+  }
+
+  /* On a phone a small illustration heads the step; on a wide screen a
+     larger one heads the explanation. */
+  .w-guide-illustration {
+    display: block;
+    inline-size: 100%;
+    max-inline-size: 15rem;
+    block-size: auto;
+    border-radius: var(--w-radius-lg);
+  }
+
+  /* The way at another company, under the step: short, numbered lines. */
+  .w-howto h2 {
+    color: var(--w-color-accent);
+    font-size: var(--w-text-lg);
+  }
+
+  .w-howto ol {
+    display: flex;
+    flex-direction: column;
+    gap: var(--w-space-2);
+    margin: 0;
+    padding-inline-start: var(--w-space-6);
+  }
+
+  .w-howto li::marker {
+    color: var(--w-color-accent);
+    font-weight: 700;
+  }
+
+  @media (min-width: 56rem) {
+    .w-centered-wide {
+      --w-width-form: 56rem;
+    }
+
+    .w-guide {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: start;
+    }
+
+    .w-guide-aside {
+      display: flex;
+      padding: var(--w-space-6);
+      border-radius: var(--w-radius-lg);
+      background: var(--w-color-surface-sunken);
+    }
+
+    .w-guide-aside > .w-guide-illustration {
+      max-inline-size: none;
+      border: 1px solid var(--w-color-border);
+    }
+
+    .w-guide > :not(.w-guide-aside) > .w-guide-illustration,
+    .w-guide-under {
+      display: none;
+    }
+  }
+
   /* Tag: a short status next to a name. */
   .w-tag {
     display: inline-block;
