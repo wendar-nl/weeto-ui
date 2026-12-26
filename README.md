@@ -43,7 +43,7 @@ Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
 (met `w-step-done`), `w-check` en `w-fieldset` (keuzerondjes en
 vinkjes), `w-empty`, `w-tag`, `w-avatar`, `w-tile` (`-small` voor een
 module in een menu of lijst), `w-sidebar`, `w-nav`, `w-menu`, `w-facts`, `w-table` (met `w-num` en `w-negative`),
-`w-explain`, `w-guide` (met `-aside`, `-under`, `-questions` en
+`w-figure`, `w-symbol`, `w-tip`, `w-sum`, `w-chart`, `w-card-link`, `w-explain`, `w-guide` (met `-aside`, `-under`, `-questions` en
 `-illustration`), `w-howto`, `w-help` (Hulp, rechtsonder). Een knop met `aria-busy="true"` toont dat hij bezig is.
 
 Alles staat in de laag `weeto`; je eigen CSS daarbuiten wint altijd.

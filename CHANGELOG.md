@@ -1,5 +1,17 @@
 # Wijzigingen
 
+## 1.9.0
+
+- Cijfers (`wendar-meta`, ADR 0040): een groot bedrag (`w-figure`), een
+  som met symbolen (`w-sum`, `w-symbol`), een grafiek zonder script
+  (`w-chart`), uitleg bij een woord als je erover gaat (`w-tip`) en een
+  kaart die één link is (`w-card-link`).
+- Twee kleuren voor cijfers, `--w-color-figure` en
+  `--w-color-figure-quiet`. Ze halen 3:1 op een kaart, licht en donker.
+- Pictogrammen erbij: `calendar`, `chart-line`, `coin-euro`, `history`,
+  `receipt`, `stack-2`, `trending-up` en `trending-down`.
+- Bestaande schermen veranderen niet.
+
 ## 1.8.0
 
 - Een vijfde uitsnede van elke illustratie, `-klein` (31:14): voor een
