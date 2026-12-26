@@ -1,7 +1,8 @@
 """Draws the Weeto help illustrations as SVG, in the settled style (weeto-ui, docs/beeldstijl.md).
 
 Every picture: an object left, a straight line with the small Weeto ring in the
-middle, an object right. One drawing, three crops: kop (3:1), kaart (5:2), leeg (1:1).
+middle, an object right. One drawing, four crops: kop (3:1), kaart (5:2), leeg (1:1) and stap (5:2),
+which is kaart on the colour of a card, for on a soft ground.
 Light and dark come from the same file (prefers-color-scheme).
 """
 
@@ -267,7 +268,13 @@ PICTURES = {
 # Each crop is centred on what is drawn, not on the ring: objects differ in
 # width, and an empty screen showed a wide margin on one side only.
 # Width and height of each crop; the leeg crop leaves room around the drawing.
-CROPS = {"kop": (1800, 600), "kaart": (1500, 600), "leeg": (1100, 1100)}
+CROPS = {"kop": (1800, 600), "kaart": (1500, 600), "leeg": (1100, 1100), "stap": (1500, 600)}
+
+# On a soft ground the usual ground disappears; stap has that of a card
+# (--w-color-surface), light and dark.
+ON_SURFACE = STYLE.replace(".bg{fill:#F2F7F7}", ".bg{fill:#FFFFFF}").replace(
+    ".bg{fill:#16303A}", ".bg{fill:#12262D}"
+)
 
 
 def centre(left, right):
@@ -287,9 +294,9 @@ def view_box(crop, middle):
     return f"{round(x - width / 2)} {round(y - height / 2)} {width} {height}"
 
 
-def svg(left, right, label, vb):
+def svg(left, right, label, vb, style=STYLE):
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="{label}">{STYLE}'
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="{label}">{style}'
         f'<rect class="bg" x="-500" y="-500" width="2800" height="1600"/>'
         f'<g fill="none" stroke-linecap="round" stroke-linejoin="round">{left}{link()}{right}</g></svg>\n'
     )
@@ -300,6 +307,12 @@ if __name__ == "__main__":
         middle = centre(left, right)
         for crop in CROPS:
             (OUT / f"{name}-{crop}.svg").write_text(
-                svg(left, right, label, view_box(crop, middle))
+                svg(
+                    left,
+                    right,
+                    label,
+                    view_box(crop, middle),
+                    ON_SURFACE if crop == "stap" else STYLE,
+                )
             )
     print(len(list(OUT.iterdir())), "files")

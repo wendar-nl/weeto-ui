@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 1.7.0
+
+- Hulp op een vaste plek: `w-help`, een knop rechtsonder op elke pagina
+  (`wendar-meta`, ADR 0036). De pagina houdt onderaan ruimte vrij.
+- Een vierde uitsnede van elke illustratie, `-stap`: gelijk aan `-kaart`
+  maar op de kleur van een kaart (wit, of donker in de donkere stand).
+  Voor een illustratie op een zachte achtergrond, zoals in `w-guide`.
+- `w-howto` kan ook in een stap staan, met een lijn erboven.
+- Bestaande schermen veranderen niet.
+
 ## 1.6.0
 
 - Stappen met uitleg: `w-guide` zet één stap links en "Wat gebeurt er?"

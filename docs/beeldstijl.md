@@ -70,13 +70,14 @@ bestand; `python3 docs/beelden/tekenen.py` schrijft alle bestanden in
 (`pip install svgelements`) om elke uitsnede in het midden te zetten van
 wat er getekend is.
 
-Elke afbeelding bestaat in drie uitsneden van dezelfde tekening:
+Elke afbeelding bestaat in vier uitsneden van dezelfde tekening:
 
 | Bestand | Verhouding | Waar |
 |---|---|---|
 | `…-kop.svg` | 3:1 | Bovenaan een helpartikel |
 | `…-kaart.svg` | 5:2 | Onderwerpkaart |
 | `…-leeg.svg` | 1:1 | Leeg scherm in de app |
+| `…-stap.svg` | 5:2 | Naast een stap, op een zachte achtergrond; gelijk aan `-kaart` maar op de kleur van een kaart |
 
 ## Schetsen van een beeld-AI
 
@@ -129,7 +130,7 @@ referentiebeelden blijven.
 
 ## Afbeeldingen
 
-In `dist/illustraties/`, elk als `-kop`, `-kaart` en `-leeg`. De
+In `dist/illustraties/`, elk als `-kop`, `-kaart`, `-leeg` en `-stap`. De
 alt-tekst staat ook in het bestand (`aria-label`). Op een onderwerpkaart,
 waar de tekst ernaast alles zegt, krijgt de afbeelding `alt=""`.
 

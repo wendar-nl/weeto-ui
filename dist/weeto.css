@@ -758,6 +758,11 @@
     font-size: var(--w-text-lg);
   }
 
+  .w-guide .w-howto {
+    padding-block-start: var(--w-space-4);
+    border-block-start: 1px solid var(--w-color-border);
+  }
+
   .w-howto ol {
     display: flex;
     flex-direction: column;
@@ -798,6 +803,36 @@
     .w-guide-under {
       display: none;
     }
+  }
+
+  /* Help: one place on every page, at the bottom right (wendar-meta, ADR
+     0036). It floats, so the page keeps room for it at its end. */
+  .w-help {
+    position: fixed;
+    inset-block-end: calc(var(--w-space-5) + env(safe-area-inset-bottom));
+    inset-inline-end: var(--w-space-5);
+    z-index: calc(var(--w-z-menu) - 1);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--w-space-2);
+    min-block-size: 2.75rem;
+    padding-inline: var(--w-space-4) var(--w-space-5);
+    border: 1px solid var(--w-color-accent);
+    border-radius: var(--w-radius-full);
+    background: var(--w-color-surface);
+    box-shadow: var(--w-shadow-raised);
+    color: var(--w-color-accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .w-help:hover {
+    background: var(--w-color-hover);
+    color: var(--w-color-accent-hover);
+  }
+
+  body:has(> .w-help) :is(.w-centered, .w-shell-main) {
+    padding-block-end: calc(var(--w-space-12) + 2.75rem);
   }
 
   /* Tag: a short status next to a name. */
@@ -1181,6 +1216,7 @@
   @media print {
     .w-sidebar,
     .w-menu,
+    .w-help,
     .w-skip-link {
       display: none;
     }
