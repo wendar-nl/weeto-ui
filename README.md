@@ -40,8 +40,8 @@ Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
 `w-field-error`, `w-form`, `w-form-row`, `w-or`, `w-alert` (`-success`,
 `-warning`, `-error`, ook als foutoverzicht met een lijst), `w-steps`
 (met `w-step-done`), `w-check` en `w-fieldset` (keuzerondjes en
-vinkjes), `w-empty`, `w-tag`, `w-avatar`, `w-tile`, `w-sidebar`,
-`w-nav`, `w-menu`, `w-facts`, `w-table` (met `w-num` en `w-negative`),
+vinkjes), `w-empty`, `w-tag`, `w-avatar`, `w-tile` (`-small` voor een
+module in een menu of lijst), `w-sidebar`, `w-nav`, `w-menu`, `w-facts`, `w-table` (met `w-num` en `w-negative`),
 `w-explain`. Een knop met `aria-busy="true"` toont dat hij bezig is.
 
 Alles staat in de laag `weeto`; je eigen CSS daarbuiten wint altijd.

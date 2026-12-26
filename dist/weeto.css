@@ -739,6 +739,19 @@
     color: var(--w-color-accent);
   }
 
+  /* The mark of a module in a menu or a list. Everything that is not a
+     module has a plain icon there. */
+  .w-tile-small {
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+    border-radius: calc(var(--w-radius) * 0.75);
+  }
+
+  .w-tile-small > .w-icon {
+    inline-size: 1rem;
+    block-size: 1rem;
+  }
+
   /* Side menu of the app. */
   .w-sidebar {
     position: sticky;
@@ -850,6 +863,12 @@
     background: var(--w-color-accent-soft);
     box-shadow: inset 3px 0 0 var(--w-color-accent);
     font-weight: 700;
+  }
+
+  /* On the soft ground of the current page a soft tile would disappear. */
+  .w-nav-link[aria-current="page"] > .w-tile {
+    background: var(--w-color-accent);
+    color: var(--w-color-on-accent);
   }
 
   /* A popover menu built on <details>: works without a script. */
