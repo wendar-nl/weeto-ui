@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.8.0
+
+- Een vijfde uitsnede van elke illustratie, `-klein` (31:14): voor een
+  kleine afbeelding naast een titel, op een witte kaart. Met een iets
+  sterkere achtergrond en ruimte links en rechts. Voor het helpcentrum
+  (`wendar-meta`, ADR 0038).
+- Bestaande schermen veranderen niet.
+
 ## 1.7.0
 
 - Hulp op een vaste plek: `w-help`, een knop rechtsonder op elke pagina

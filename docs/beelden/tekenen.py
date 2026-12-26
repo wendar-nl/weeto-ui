@@ -1,8 +1,9 @@
 """Draws the Weeto help illustrations as SVG, in the settled style (weeto-ui, docs/beeldstijl.md).
 
 Every picture: an object left, a straight line with the small Weeto ring in the
-middle, an object right. One drawing, four crops: kop (3:1), kaart (5:2), leeg (1:1) and stap (5:2),
-which is kaart on the colour of a card, for on a soft ground.
+middle, an object right. One drawing, five crops: kop (3:1), kaart (5:2), leeg (1:1), stap (5:2),
+which is kaart on the colour of a card, for on a soft ground, and klein (31:14),
+for a small picture beside a title on a card.
 Light and dark come from the same file (prefers-color-scheme).
 """
 
@@ -268,13 +269,22 @@ PICTURES = {
 # Each crop is centred on what is drawn, not on the ring: objects differ in
 # width, and an empty screen showed a wide margin on one side only.
 # Width and height of each crop; the leeg crop leaves room around the drawing.
-CROPS = {"kop": (1800, 600), "kaart": (1500, 600), "leeg": (1100, 1100), "stap": (1500, 600)}
+CROPS = {"kop": (1800, 600), "kaart": (1500, 600), "leeg": (1100, 1100), "stap": (1500, 600), "klein": (1240, 560)}
 
-# On a soft ground the usual ground disappears; stap has that of a card
-# (--w-color-surface), light and dark.
-ON_SURFACE = STYLE.replace(".bg{fill:#F2F7F7}", ".bg{fill:#FFFFFF}").replace(
-    ".bg{fill:#16303A}", ".bg{fill:#12262D}"
-)
+
+def _on(light, dark):
+    return STYLE.replace(".bg{fill:#F2F7F7}", f".bg{{fill:{light}}}").replace(
+        ".bg{fill:#16303A}", f".bg{{fill:{dark}}}"
+    )
+
+
+STYLES = {
+    # On a soft ground the usual ground disappears; stap has that of a card
+    # (--w-color-surface), light and dark.
+    "stap": _on("#FFFFFF", "#12262D"),
+    # Small and on white the usual ground is too faint to see.
+    "klein": _on("#E9F3F3", "#1B3A44"),
+}
 
 
 def centre(left, right):
@@ -312,7 +322,7 @@ if __name__ == "__main__":
                     right,
                     label,
                     view_box(crop, middle),
-                    ON_SURFACE if crop == "stap" else STYLE,
+                    STYLES.get(crop, STYLE),
                 )
             )
     print(len(list(OUT.iterdir())), "files")
