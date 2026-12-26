@@ -1192,6 +1192,12 @@
     color: var(--w-color-text);
   }
 
+  /* A loss: the row in red, and its arrow points down. Only for a result;
+     costs are always a minus and stay as they are (ADR 0041). */
+  .w-sum > .w-loss :is(dd, .w-symbol, .w-symbol > .w-icon) {
+    color: var(--w-color-danger);
+  }
+
   /* Chart: an SVG drawn on the server, so without a script. The figures
      are always there as text too; hide the drawing from screen readers. */
   .w-chart {
