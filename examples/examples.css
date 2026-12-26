@@ -149,3 +149,7 @@
 .illustration code {
   font-size: 0.8125rem;
 }
+
+.figure-sample {
+  max-inline-size: 20rem;
+}

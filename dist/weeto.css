@@ -37,6 +37,10 @@
     --w-color-sand: #f3eadd;
     /* Decoration only (the logo, drawings): too light for text, borders or icons. */
     --w-color-gold: #c2a27c;
+    /* Figures: symbols and charts. Never the accent, which says "you can
+       click here" (wendar-meta, ADR 0040). Both 3:1 on a card. */
+    --w-color-figure: #9c7f5a;
+    --w-color-figure-quiet: #748d93;
     --w-color-hover: color-mix(in oklab, var(--w-color-accent) 9%, var(--w-color-surface));
     --w-color-focus: #b35c00;
     --w-color-info: #0b6b74;
@@ -110,6 +114,8 @@
       --w-color-accent-soft: #163a40;
       --w-color-on-accent: #072226;
       --w-color-sand: #3a3226;
+      --w-color-figure: #c2a27c;
+      --w-color-figure-quiet: #7d969c;
       --w-color-focus: #ffb15c;
       --w-color-info: #5cc2c9;
       --w-color-info-soft: #163a40;
@@ -1100,6 +1106,195 @@
     .w-facts dt {
       grid-column: 1 / -1;
     }
+  }
+
+  /* Figures (wendar-meta, ADR 0040): one number that matters, a chart, and
+     the sum behind it, each with its own symbol. */
+  .w-figure {
+    display: block;
+    font-family: var(--w-font-heading);
+    font-size: var(--w-figure-size, 1.75rem);
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    line-height: 1.15;
+  }
+
+  /* A symbol always means the same. A word goes with it, unless what
+     follows says it all, such as a date. */
+  .w-symbol {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--w-space-2);
+    color: var(--w-color-muted);
+  }
+
+  .w-symbol > .w-icon {
+    color: var(--w-color-figure);
+  }
+
+  /* More about a word, on hover. Also say it in the help centre: a phone
+     has no hover. */
+  .w-tip {
+    position: relative;
+  }
+
+  @media (hover: hover) {
+    .w-tip:hover::after {
+      content: attr(data-tip);
+      position: absolute;
+      inset-block-end: 100%;
+      inset-inline-start: 0;
+      z-index: 1;
+      inline-size: max-content;
+      max-inline-size: 16rem;
+      padding: var(--w-space-1) var(--w-space-3);
+      border-radius: var(--w-radius);
+      background: var(--w-color-text);
+      color: var(--w-color-surface);
+      font-size: var(--w-text-sm);
+      font-weight: 400;
+      line-height: 1.4;
+      text-align: start;
+    }
+  }
+
+  .w-sum {
+    display: grid;
+    gap: var(--w-space-2);
+    margin: 0;
+  }
+
+  .w-sum > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--w-space-3);
+  }
+
+  .w-sum dt {
+    display: flex;
+  }
+
+  .w-sum dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .w-sum > .w-sum-total {
+    margin-block-start: var(--w-space-1);
+    padding-block-start: var(--w-space-3);
+    border-block-start: 1px solid var(--w-color-text);
+    font-weight: 700;
+  }
+
+  .w-sum-total .w-symbol {
+    color: var(--w-color-text);
+  }
+
+  /* Chart: an SVG drawn on the server, so without a script. The figures
+     are always there as text too; hide the drawing from screen readers. */
+  .w-chart {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    overflow: visible;
+  }
+
+  .w-chart-line,
+  .w-chart-line-quiet {
+    fill: none;
+    stroke: var(--w-color-figure);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .w-chart-line-quiet {
+    stroke: var(--w-color-figure-quiet);
+    stroke-linecap: butt;
+  }
+
+  .w-chart-area {
+    fill: var(--w-color-surface-sunken);
+  }
+
+  /* A line without length and with round ends: a dot that keeps its size
+     however wide the chart is. The ring sets it apart from the lines. */
+  .w-chart-dot,
+  .w-chart-ring {
+    fill: none;
+    stroke: var(--w-color-figure);
+    stroke-width: 10;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .w-chart-ring {
+    stroke: var(--w-color-surface);
+    stroke-width: 14;
+  }
+
+  .w-chart-bar {
+    fill: var(--w-color-figure);
+  }
+
+  .w-chart-text {
+    fill: var(--w-color-text);
+    font-size: 13px;
+    text-anchor: middle;
+  }
+
+  /* Under a chart: where it starts, what the lines are, where it ends. */
+  .w-chart-legend {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--w-space-3);
+    margin: 0;
+    color: var(--w-color-muted);
+    font-size: var(--w-text-xs);
+  }
+
+  .w-chart-legend > span {
+    display: inline-flex;
+    gap: var(--w-space-2);
+    white-space: nowrap;
+  }
+
+  .w-chart-key::before {
+    content: "";
+    display: inline-block;
+    inline-size: 0.75rem;
+    block-size: 2px;
+    margin-inline-end: var(--w-space-1);
+    background: var(--w-color-figure);
+    vertical-align: middle;
+  }
+
+  .w-chart-key-quiet::before {
+    background: var(--w-color-figure-quiet);
+  }
+
+  /* A card that is one link to more about it. */
+  .w-card-link {
+    display: flex;
+    flex-direction: column;
+    gap: var(--w-space-4);
+    color: var(--w-color-text);
+    text-decoration: none;
+  }
+
+  .w-card-link:hover {
+    border-color: var(--w-color-accent);
+    color: var(--w-color-text);
+  }
+
+  .w-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--w-space-3);
   }
 
   /* Table: for records and figures. Wide tables scroll inside their box. */
