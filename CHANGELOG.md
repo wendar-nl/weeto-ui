@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 1.10.0
+
+- `w-loss` voor een regel in `w-sum`: een resultaat onder nul is rood
+  (`wendar-meta`, ADR 0041).
+- Pictogram erbij: `external-link`, voor een link naar een andere site.
+- Bestaande schermen veranderen niet.
+
 ## 1.9.0
 
 - Cijfers (`wendar-meta`, ADR 0040): een groot bedrag (`w-figure`), een
