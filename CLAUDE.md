@@ -37,8 +37,9 @@ over. Deze repo is **openbaar**.
     teken; tekst haalt 4,5:1, grote tekst en randen van velden 3:1; elk
     onderdeel werkt met het toetsenbord en heeft een zichtbare focus.
 13. **Licht en donker:** elke kleur heeft een waarde voor beide standen.
-14. **Een wijziging die bestaande schermen verandert, krijgt een nieuw
-    hoofdnummer** (ADR 0023, punt 3), en staat in `CHANGELOG.md`.
+14. **Elke wijziging staat in `CHANGELOG.md`,** en het nummer volgt ADR
+    0048: heel als een repo iets moet aanpassen, midden als er iets bij
+    komt of er anders uitziet, laatste als er iets is hersteld.
 15. **Zeg wat getest is en wat niet,** in de pull request.
 
 ## Taal
