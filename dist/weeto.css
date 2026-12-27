@@ -41,14 +41,14 @@
     --w-color-gold: #c2a27c;
     /* Figures: symbols and charts. Never the accent, which says "you can
        click here" (wendar-meta, ADR 0040). Both 3:1 on a card. */
-    --w-color-figure: #2f6ca8;
+    --w-color-figure: #1668dc;
     --w-color-figure-quiet: #748d93;
     /* The parts of a whole, from large to small; then all that is smaller,
        and what is not known or not part of it. Neighbours differ enough
        without colour vision too. Name and percentage always stand beside
        them: not every one is 3:1 on a card. */
     --w-color-part-1: var(--w-color-figure);
-    --w-color-part-2: #9a7fd1;
+    --w-color-part-2: #a184d6;
     --w-color-part-3: #1f4468;
     --w-color-part-4: #5fa3d9;
     --w-color-part-rest: #b4c3c8;
@@ -1137,6 +1137,25 @@
     line-height: 1.15;
   }
 
+  /* Smaller figures that go with it. Calm: the large one matters. */
+  .w-figure-more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--w-space-2) var(--w-space-6);
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  .w-figure-more dt {
+    color: var(--w-color-muted);
+    font-size: var(--w-text-xs);
+  }
+
+  .w-figure-more dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
   /* A symbol always means the same. A word goes with it, unless what
      follows says it all, such as a date. */
   .w-symbol {
@@ -1229,7 +1248,7 @@
   .w-chart-line-quiet {
     fill: none;
     stroke: var(--w-color-figure);
-    stroke-width: 2;
+    stroke-width: 3;
     stroke-linecap: round;
     stroke-linejoin: round;
     vector-effect: non-scaling-stroke;
@@ -1237,6 +1256,7 @@
 
   .w-chart-line-quiet {
     stroke: var(--w-color-figure-quiet);
+    stroke-width: 2;
     stroke-linecap: butt;
   }
 
@@ -1250,14 +1270,14 @@
   .w-chart-ring {
     fill: none;
     stroke: var(--w-color-figure);
-    stroke-width: 10;
+    stroke-width: 15;
     stroke-linecap: round;
     vector-effect: non-scaling-stroke;
   }
 
   .w-chart-ring {
     stroke: var(--w-color-surface);
-    stroke-width: 14;
+    stroke-width: 19;
   }
 
   .w-chart-bar {
