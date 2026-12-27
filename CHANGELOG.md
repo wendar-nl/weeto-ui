@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 4.0.0
+
+- **Het blauw van grafieken en symbolen is helderder**, in de lichte
+  stand. Het paars van een tweede deel is iets lichter, zodat de twee uit
+  elkaar blijven. De donkere stand houdt zijn kleuren.
+- De lijn van een grafiek is iets dikker en het balletje groter.
+- `w-figure-more`: kleinere cijfers onder een groot bedrag.
+
 ## 3.0.0
 
 - **Grafieken en symbolen bij cijfers zijn blauw** in plaats van zand
