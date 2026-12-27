@@ -1,5 +1,18 @@
 # Wijzigingen
 
+## 3.0.0
+
+- **Grafieken en symbolen bij cijfers zijn blauw** in plaats van zand
+  (`wendar-meta`, ADR 0047). `--w-color-figure` heeft een andere waarde;
+  wie die gebruikt, hoeft niets te doen.
+- Zes kleuren voor de delen van een geheel: `--w-color-part-1` tot en
+  met `-4`, `-rest` en `-none`, licht en donker.
+- `w-ring`: een ring met het belangrijkste cijfer in het midden.
+  `w-parts`: de delen als lijst. `w-bars`: bedragen vergelijken met
+  liggende balken, die altijd passen.
+- Het logo, de illustraties, `--w-color-sand` en `--w-color-gold`
+  veranderen niet.
+
 ## 2.0.0
 
 - **Tabellen zien er anders uit** (`wendar-meta`, ADR 0043). De koppen

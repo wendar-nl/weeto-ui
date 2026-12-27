@@ -44,6 +44,13 @@
 .swatch-accent-soft { --swatch: var(--w-color-accent-soft); }
 .swatch-sand { --swatch: var(--w-color-sand); }
 .swatch-gold { --swatch: var(--w-color-gold); }
+.swatch-figure { --swatch: var(--w-color-figure); }
+.swatch-part-1 { --swatch: var(--w-color-part-1); }
+.swatch-part-2 { --swatch: var(--w-color-part-2); }
+.swatch-part-3 { --swatch: var(--w-color-part-3); }
+.swatch-part-4 { --swatch: var(--w-color-part-4); }
+.swatch-part-rest { --swatch: var(--w-color-part-rest); }
+.swatch-part-none { --swatch: var(--w-color-part-none); }
 .swatch-success { --swatch: var(--w-color-success); }
 .swatch-warning { --swatch: var(--w-color-warning); }
 .swatch-danger { --swatch: var(--w-color-danger); }

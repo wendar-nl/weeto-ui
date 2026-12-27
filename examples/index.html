@@ -18,7 +18,7 @@
 
 <section class="w-stack" aria-labelledby="kleuren">
 <h2 id="kleuren">Kleuren</h2>
-<ul class="swatches"><li class="swatch swatch-page"><span class="swatch-chip"></span><span>Achtergrond<br><code>--w-color-page</code></span></li><li class="swatch swatch-surface"><span class="swatch-chip"></span><span>Vlak<br><code>--w-color-surface</code></span></li><li class="swatch swatch-text"><span class="swatch-chip"></span><span>Tekst<br><code>--w-color-text</code></span></li><li class="swatch swatch-muted"><span class="swatch-chip"></span><span>Gedempt<br><code>--w-color-muted</code></span></li><li class="swatch swatch-border"><span class="swatch-chip"></span><span>Rand<br><code>--w-color-border</code></span></li><li class="swatch swatch-accent"><span class="swatch-chip"></span><span>Accent<br><code>--w-color-accent</code></span></li><li class="swatch swatch-accent-soft"><span class="swatch-chip"></span><span>Accent zacht<br><code>--w-color-accent-soft</code></span></li><li class="swatch swatch-sand"><span class="swatch-chip"></span><span>Zand<br><code>--w-color-sand</code></span></li><li class="swatch swatch-gold"><span class="swatch-chip"></span><span>Goud<br><code>--w-color-gold</code></span></li><li class="swatch swatch-success"><span class="swatch-chip"></span><span>Gelukt<br><code>--w-color-success</code></span></li><li class="swatch swatch-warning"><span class="swatch-chip"></span><span>Let op<br><code>--w-color-warning</code></span></li><li class="swatch swatch-danger"><span class="swatch-chip"></span><span>Fout<br><code>--w-color-danger</code></span></li></ul>
+<ul class="swatches"><li class="swatch swatch-page"><span class="swatch-chip"></span><span>Achtergrond<br><code>--w-color-page</code></span></li><li class="swatch swatch-surface"><span class="swatch-chip"></span><span>Vlak<br><code>--w-color-surface</code></span></li><li class="swatch swatch-text"><span class="swatch-chip"></span><span>Tekst<br><code>--w-color-text</code></span></li><li class="swatch swatch-muted"><span class="swatch-chip"></span><span>Gedempt<br><code>--w-color-muted</code></span></li><li class="swatch swatch-border"><span class="swatch-chip"></span><span>Rand<br><code>--w-color-border</code></span></li><li class="swatch swatch-accent"><span class="swatch-chip"></span><span>Accent<br><code>--w-color-accent</code></span></li><li class="swatch swatch-accent-soft"><span class="swatch-chip"></span><span>Accent zacht<br><code>--w-color-accent-soft</code></span></li><li class="swatch swatch-sand"><span class="swatch-chip"></span><span>Zand<br><code>--w-color-sand</code></span></li><li class="swatch swatch-gold"><span class="swatch-chip"></span><span>Goud<br><code>--w-color-gold</code></span></li><li class="swatch swatch-success"><span class="swatch-chip"></span><span>Gelukt<br><code>--w-color-success</code></span></li><li class="swatch swatch-warning"><span class="swatch-chip"></span><span>Let op<br><code>--w-color-warning</code></span></li><li class="swatch swatch-danger"><span class="swatch-chip"></span><span>Fout<br><code>--w-color-danger</code></span></li><li class="swatch swatch-figure"><span class="swatch-chip"></span><span>Cijfers<br><code>--w-color-figure</code></span></li><li class="swatch swatch-part-1"><span class="swatch-chip"></span><span>Deel 1<br><code>--w-color-part-1</code></span></li><li class="swatch swatch-part-2"><span class="swatch-chip"></span><span>Deel 2<br><code>--w-color-part-2</code></span></li><li class="swatch swatch-part-3"><span class="swatch-chip"></span><span>Deel 3<br><code>--w-color-part-3</code></span></li><li class="swatch swatch-part-4"><span class="swatch-chip"></span><span>Deel 4<br><code>--w-color-part-4</code></span></li><li class="swatch swatch-part-rest"><span class="swatch-chip"></span><span>Overig<br><code>--w-color-part-rest</code></span></li><li class="swatch swatch-part-none"><span class="swatch-chip"></span><span>Leeg<br><code>--w-color-part-none</code></span></li></ul>
 </section>
 
 <section class="w-stack" aria-labelledby="logo">
@@ -292,6 +292,42 @@
   <path d="M21 10l0 7l-7 0" /></svg> resultaat, <svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 3" />
   <path d="M13 20.94a9 9 0 1 0 -4.087 -.49" />
   <path d="M4 21h5v-5" /></svg> sinds de vorige keer. Cijfers en grafieken zijn nooit petrol: die kleur zegt dat je ergens kunt klikken.</p>
+</section>
+
+<section class="w-stack" aria-labelledby="verdeling">
+<h2 id="verdeling">Verdeling en balken</h2>
+<p>De kleur zegt de plek op de lijst, van groot naar klein. Naam en percentage staan er altijd bij.</p>
+<div class="figure-sample w-card w-stack">
+<div class="w-ring">
+<svg aria-hidden="true" viewBox="0 0 100 100"><g transform="rotate(-90 50 50)">
+<circle class="w-part-1" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="41.2 100" stroke-dashoffset="0"/>
+<circle class="w-part-2" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="23.2 100" stroke-dashoffset="-42"/>
+<circle class="w-part-3" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="13.2 100" stroke-dashoffset="-66"/>
+<circle class="w-part-4" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="7.2 100" stroke-dashoffset="-80"/>
+<circle class="w-part-rest" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="6.2 100" stroke-dashoffset="-88"/>
+<circle class="w-part-none" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="4.2 100" stroke-dashoffset="-95"/>
+</g></svg>
+<span class="w-ring-text"><strong>42%</strong>Aandelen</span>
+</div>
+<dl class="w-parts">
+<div><dt class="w-part-1">Aandelen</dt><dd>42%</dd></div>
+<div><dt class="w-part-2">ETF's</dt><dd>24%</dd></div>
+<div><dt class="w-part-3">Obligaties</dt><dd>14%</dd></div>
+<div><dt class="w-part-4">Cash</dt><dd>8%</dd></div>
+<div><dt class="w-part-rest">Overig (3)</dt><dd>7%</dd></div>
+<div><dt class="w-part-none">Nog niet ingevuld</dt><dd>5%</dd></div>
+</dl>
+</div>
+<p>Eén deel van een geheel:</p>
+<div class="w-ring">
+<svg aria-hidden="true" viewBox="0 0 100 100"><circle class="w-part-none" cx="50" cy="50" r="42"/><circle class="w-part-1" cx="50" cy="50" r="42" pathLength="100" stroke-dasharray="17.5 100" transform="rotate(-90 50 50)"/></svg>
+<span class="w-ring-text"><strong>17,5%</strong>van je beleggingen</span>
+</div>
+<p>Bedragen vergelijken:</p>
+<dl class="w-bars figure-sample">
+<div><dt>2026</dt><dd><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect class="w-bar-track" width="100" height="10"/><rect class="w-bar" width="74" height="10"/></svg></dd><dd>€ 41,20</dd></div>
+<div><dt>2025</dt><dd><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect class="w-bar-track" width="100" height="10"/><rect class="w-bar" width="100" height="10"/></svg></dd><dd>€ 55,70</dd></div>
+</dl>
 </section>
 
 <section class="w-stack" aria-labelledby="feiten">

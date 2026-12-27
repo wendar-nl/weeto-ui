@@ -41,8 +41,18 @@
     --w-color-gold: #c2a27c;
     /* Figures: symbols and charts. Never the accent, which says "you can
        click here" (wendar-meta, ADR 0040). Both 3:1 on a card. */
-    --w-color-figure: #9c7f5a;
+    --w-color-figure: #2f6ca8;
     --w-color-figure-quiet: #748d93;
+    /* The parts of a whole, from large to small; then all that is smaller,
+       and what is not known or not part of it. Neighbours differ enough
+       without colour vision too. Name and percentage always stand beside
+       them: not every one is 3:1 on a card. */
+    --w-color-part-1: var(--w-color-figure);
+    --w-color-part-2: #9a7fd1;
+    --w-color-part-3: #1f4468;
+    --w-color-part-4: #5fa3d9;
+    --w-color-part-rest: #b4c3c8;
+    --w-color-part-none: #e1e9eb;
     --w-color-hover: color-mix(in oklab, var(--w-color-accent) 9%, var(--w-color-surface));
     --w-color-focus: #b35c00;
     --w-color-info: #0b6b74;
@@ -117,8 +127,13 @@
       --w-color-accent-soft: #163a40;
       --w-color-on-accent: #072226;
       --w-color-sand: #3a3226;
-      --w-color-figure: #c2a27c;
+      --w-color-figure: #6faee6;
       --w-color-figure-quiet: #7d969c;
+      --w-color-part-2: #8468c4;
+      --w-color-part-3: #b9d8f5;
+      --w-color-part-4: #4a7fb8;
+      --w-color-part-rest: #4c6670;
+      --w-color-part-none: #29444c;
       --w-color-focus: #ffb15c;
       --w-color-info: #5cc2c9;
       --w-color-info-soft: #163a40;
@@ -1285,6 +1300,133 @@
     background: var(--w-color-figure-quiet);
   }
 
+  /* A ring: the parts of a whole, with the figure that matters inside.
+     Each circle has pathLength 100, so a dash is a percentage. */
+  .w-ring {
+    display: grid;
+    place-items: center;
+    inline-size: var(--w-ring-size, 9.25rem);
+    max-inline-size: 100%;
+  }
+
+  .w-ring > * {
+    grid-area: 1 / 1;
+  }
+
+  .w-ring > svg {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .w-ring circle {
+    fill: none;
+    stroke: var(--w-part, var(--w-color-part-none));
+    stroke-width: 15;
+  }
+
+  .w-ring-text {
+    max-inline-size: 57%;
+    color: var(--w-color-muted);
+    font-size: var(--w-text-xs);
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .w-ring-text > strong {
+    display: block;
+    color: var(--w-color-text);
+    font-family: var(--w-font-heading);
+    font-size: 1.25rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+
+  .w-part-1 { --w-part: var(--w-color-part-1); }
+  .w-part-2 { --w-part: var(--w-color-part-2); }
+  .w-part-3 { --w-part: var(--w-color-part-3); }
+  .w-part-4 { --w-part: var(--w-color-part-4); }
+  .w-part-rest { --w-part: var(--w-color-part-rest); }
+  .w-part-none { --w-part: var(--w-color-part-none); }
+
+  /* The parts of a ring as text. */
+  .w-parts,
+  .w-bars {
+    margin: 0;
+  }
+
+  .w-parts > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--w-space-3);
+    min-block-size: 1.9375rem;
+  }
+
+  .w-parts > div + div {
+    border-block-start: 1px solid var(--w-color-border);
+  }
+
+  .w-parts dt {
+    display: flex;
+    align-items: center;
+    gap: var(--w-space-2);
+  }
+
+  .w-parts dt::before {
+    content: "";
+    flex: none;
+    inline-size: 0.75rem;
+    block-size: 0.75rem;
+    border-radius: 0.1875rem;
+    background: var(--w-part);
+  }
+
+  .w-parts .w-part-none {
+    color: var(--w-color-muted);
+  }
+
+  .w-parts dd,
+  .w-bars dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+  }
+
+  /* Amounts to compare, one below the other: it always fits. */
+  .w-bars {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    gap: 0 var(--w-space-3);
+  }
+
+  .w-bars > div {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: center;
+    min-block-size: 2.125rem;
+  }
+
+  .w-bars dt {
+    color: var(--w-color-muted);
+  }
+
+  .w-bars svg {
+    display: block;
+    inline-size: 100%;
+    block-size: 0.625rem;
+    border-radius: 0.3125rem;
+  }
+
+  .w-bar-track {
+    fill: var(--w-color-surface-sunken);
+  }
+
+  .w-bar {
+    fill: var(--w-color-figure);
+  }
+
   /* A card that is one link to more about it. */
   .w-card-link {
     display: flex;
@@ -1522,6 +1664,11 @@
 
 @layer weeto.utilities {
   @media (forced-colors: active) {
+    .w-ring circle,
+    .w-parts dt::before {
+      forced-color-adjust: none;
+    }
+
     .w-nav-link[aria-current="page"] {
       outline: 2px solid CanvasText;
     }
