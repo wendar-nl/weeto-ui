@@ -1,5 +1,18 @@
 # Wijzigingen
 
+## 2.0.0
+
+- **Tabellen zien er anders uit** (`wendar-meta`, ADR 0043). De koppen
+  zijn groter en vet en staan op een lichte band. De naam van een rij is
+  gewone tekst.
+- Tabellen kunnen meer: sorteren via de kop (`w-sort`), een totaal in
+  `tfoot` en een lichte achtergrond onder de muis.
+- `w-rows`: dezelfde gegevens als lijst, voor een telefoon. Met
+  `w-only-wide` en `w-only-narrow` kies je wat waar te zien is.
+- `w-choice`: kiezen tussen weergaven, zoals kaarten en een tabel.
+- Pictogrammen erbij: `arrow-down`, `arrow-up` en `table`.
+- **Overstappen:** een laatste rij met een totaal hoort in `tfoot`.
+
 ## 1.10.0
 
 - `w-loss` voor een regel in `w-sum`: een resultaat onder nul is rood
