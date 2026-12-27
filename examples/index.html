@@ -302,16 +302,33 @@
 <div><dt>E-mailadres</dt><dd>sanne@voorbeeld.test</dd><button class="w-button w-button-small" type="button">Wijzig</button></div>
 </dl>
 </div>
-<section class="w-table-wrap" tabindex="0" aria-label="Voorbeeld van een tabel">
+<h2 id="tabel">Tabel</h2>
+<nav class="w-choice w-only-wide" aria-label="Weergave">
+<a href="#tabel"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" />
+  <path d="M14 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" />
+  <path d="M4 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" />
+  <path d="M14 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /></svg>Kaarten</a>
+<a href="#tabel" aria-current="true"><svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14" />
+  <path d="M3 10h18" />
+  <path d="M10 3v18" /></svg>Tabel</a>
+</nav>
+<section class="w-table-wrap w-only-wide" tabindex="0" aria-label="Voorbeeld van een tabel">
 <table class="w-table">
-<caption class="w-visually-hidden">Voorbeeld van een tabel</caption>
-<thead><tr><th scope="col">Fonds</th><th scope="col" class="w-num">Aantal</th><th scope="col" class="w-num">Waarde</th></tr></thead>
+<caption class="w-visually-hidden">Voorbeeld van een tabel. Kies een kop om te sorteren.</caption>
+<thead><tr><th scope="col"><a class="w-sort" href="#tabel">Fonds</a></th><th scope="col" class="w-num"><a class="w-sort" href="#tabel">Aantal</a></th><th scope="col" class="w-num" aria-sort="descending"><a class="w-sort" href="#tabel">Waarde<svg class="w-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5l0 14" />
+  <path d="M18 13l-6 6" />
+  <path d="M6 13l6 6" /></svg></a></th><th scope="col" class="w-num"><a class="w-sort" href="#tabel">Resultaat</a></th></tr></thead>
 <tbody>
-<tr><td>[FONDS A]</td><td class="w-num">[AANTAL]</td><td class="w-num">[BEDRAG]</td></tr>
-<tr><td>[FONDS B]</td><td class="w-num">[AANTAL]</td><td class="w-num w-negative">−[BEDRAG]</td></tr>
+<tr><th scope="row"><a href="#tabel">Voorbeeldfonds</a></th><td class="w-num">42</td><td class="w-num">€ 4.620,00</td><td class="w-num">+ € 804,40</td></tr>
+<tr><th scope="row"><a href="#tabel">Noordzee Energie</a></th><td class="w-num">60</td><td class="w-num">€ 1.740,00</td><td class="w-num w-negative">− € 151,10</td></tr>
 </tbody>
+<tfoot><tr><th scope="row">Samen</th><td></td><td class="w-num">€ 6.360,00</td><td class="w-num">+ € 653,30</td></tr></tfoot>
 </table>
 </section>
+<ul class="w-card w-rows w-only-narrow">
+<li><span><a href="#tabel">Voorbeeldfonds</a><span class="w-muted">42</span></span><span class="w-rows-amount">€ 4.620,00<span class="w-muted">+ € 804,40</span></span></li>
+<li><span><a href="#tabel">Noordzee Energie</a><span class="w-muted">60</span></span><span class="w-rows-amount">€ 1.740,00<span class="w-muted w-negative">− € 151,10</span></span></li>
+</ul>
 </section>
 </main>
 </body>
