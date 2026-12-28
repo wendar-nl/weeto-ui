@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 4.1.0
+
+- Icoon `cash` erbij, voor *Overig* in de som van een belegging
+  (`wendar-meta`, ADR 0049). Verder verandert er niets.
+
 ## 4.0.0
 
 - **Het blauw van grafieken en symbolen is helderder**, in de lichte
