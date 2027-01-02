@@ -34,7 +34,10 @@ Klassen beginnen met `w-`, variabelen met `--w-`.
 
 Opbouw: `w-stack`, `w-cluster`, `w-grid`, `w-centered` (een klein
 formulier in het midden; `w-centered-wide` voor stappen met uitleg), `w-shell` (menu links, inhoud rechts; op een
-telefoon een balk bovenaan).
+telefoon een balk bovenaan), `w-page-wide` (een pagina die ruimte nodig
+heeft), `w-head` (een kop met wat je daar kunt doen ernaast), `w-links`
+(een rij links) en `w-split` (één ding helemaal: links wat het is, rechts
+wat erbij hoort).
 
 Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
 `-block`, `-small`), `w-field` met `w-label`, `w-input`, `w-hint`,
@@ -42,7 +45,7 @@ Onderdelen: `w-card`, `w-button` (`-primary`, `-quiet`, `-danger`,
 `-warning`, `-error`, ook als foutoverzicht met een lijst), `w-steps`
 (met `w-step-done`), `w-check` en `w-fieldset` (keuzerondjes en
 vinkjes), `w-empty`, `w-tag`, `w-avatar`, `w-tile` (`-small` voor een
-module in een menu of lijst), `w-sidebar`, `w-nav`, `w-menu`, `w-facts`, `w-table` (met `w-num`, `w-sort` en `w-negative`), `w-rows`, `w-choice`,
+module in een menu of lijst), `w-sidebar`, `w-nav`, `w-menu`, `w-facts`, `w-pairs` (naam en waarde aan de twee einden van een rij), `w-table` (met `w-num`, `w-sort` en `w-negative`), `w-rows`, `w-choice`,
 `w-figure` met `w-figure-more`, `w-symbol`, `w-tip`, `w-sum` (met `w-loss`), `w-chart`, `w-ring` met `w-parts`, `w-bars`, `w-card-link`, `w-explain`, `w-guide` (met `-aside`, `-under`, `-questions` en
 `-illustration`), `w-howto`, `w-help` (Hulp, rechtsonder). Een knop met `aria-busy="true"` toont dat hij bezig is.
 
