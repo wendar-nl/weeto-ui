@@ -1,5 +1,16 @@
 # Wijzigingen
 
+## 4.2.0
+
+- Opbouw van een pagina, voor elke module (`wendar-meta`, ADR 0053 en
+  ADR 0066): `w-page-wide` (een pagina die ruimte nodig heeft), `w-head`
+  (een kop met wat je daar kunt doen ernaast), `w-links` (een rij links)
+  en `w-split` (één ding helemaal: links wat het is, rechts wat erbij
+  hoort).
+- `w-pairs`: naam en waarde aan de twee einden van een rij.
+- `--w-width-wide` erbij. Verder verandert er niets; wie dit niet
+  gebruikt, hoeft niets te doen.
+
 ## 4.1.0
 
 - Icoon `cash` erbij, voor *Overig* in de som van een belegging
